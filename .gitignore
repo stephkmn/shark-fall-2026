@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------------------
+# shrak/.gitignore
+#
+# What belongs in this repo: the scripts, the hand-clicked annotations, and the
+# small text outputs derived from them. What does not: ~51 GB of video, and
+# anything a script can regenerate from that video.
+#
+# Rule of thumb for anything new -- if losing it means re-clicking points by
+# hand, track it. If losing it means re-running a script, ignore it.
+# ---------------------------------------------------------------------------
+
+# --- source footage and archives (~51 GB, never in git) --------------------
+original_zips/
+*.zip
+extracted/
+data/originals/
+data/derived/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+
+# --- large derived artifacts (regenerate with the tools/ scripts) ----------
+# contact_sheets: 85 MB of review PNGs   -> tools/contact_sheets.py
+# frames:         full-resolution grabs  -> tools/grab_frame.py
+audit/contact_sheets/
+audit/frames/
+
+# 300 dpi plots from tools/stabilize.py (~12 MB, rewritten on every run).
+# Binary files that change wholesale on each run bloat history fast, and these
+# are one command away. If you need a specific figure pinned to a specific
+# commit -- a panel that went into a talk or a paper -- force-add just that
+# one:  git add -f figures/<name>.png
+figures/
+
+# --- backups, caches, scratch ---------------------------------------------
+audit/_backup_*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- OS and editor noise ---------------------------------------------------
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------------
+# Deliberately NOT ignored, listed here so the intent survives:
+#
+#   tools/*.py                     the scripts
+#   annotations/*_points.csv       708 hand-clicked positions. Irreplaceable.
+#   annotations/*_stabilized.csv   derived, but small, and pairs with a commit
+#                                  of stabilize.py -- keeping both means a
+#                                  result can be traced to the code that made it
+#   summary/*.csv                  per-track and corpus statistics
+#   audit/*.csv, audit/*.md        metadata, clip scores, telemetry, reports
+#   audit/srt/*.srt               recovered DJI telemetry, 12 MB of text
+#   audit/stabilize/*             quality reports and per-frame-pair diagnostics
+#   audit/logs/*                  run logs
+# ---------------------------------------------------------------------------

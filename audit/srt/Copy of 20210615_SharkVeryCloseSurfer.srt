@@ -1,0 +1,5661 @@
+1
+00:00:00,015 --> 00:00:00,048
+<font size="36">FrameCnt : 8432, DiffTime : 33ms
+2021-06-15 09:04:50,959,470
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553420] [altitude: 54.924999] </font>
+
+
+2
+00:00:00,048 --> 00:00:00,048
+
+
+3
+00:00:00,048 --> 00:00:00,082
+<font size="36">FrameCnt : 8433, DiffTime : 34ms
+2021-06-15 09:04:50,992,836
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553420] [altitude: 54.924999] </font>
+
+
+4
+00:00:00,082 --> 00:00:00,082
+
+
+5
+00:00:00,082 --> 00:00:00,115
+<font size="36">FrameCnt : 8434, DiffTime : 33ms
+2021-06-15 09:04:51,026,204
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553420] [altitude: 54.924999] </font>
+
+
+6
+00:00:00,115 --> 00:00:00,115
+
+
+7
+00:00:00,115 --> 00:00:00,148
+<font size="36">FrameCnt : 8435, DiffTime : 33ms
+2021-06-15 09:04:51,059,563
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553420] [altitude: 54.938000] </font>
+
+
+8
+00:00:00,148 --> 00:00:00,148
+
+
+9
+00:00:00,148 --> 00:00:00,182
+<font size="36">FrameCnt : 8436, DiffTime : 34ms
+2021-06-15 09:04:51,092,928
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553420] [altitude: 54.938000] </font>
+
+
+10
+00:00:00,182 --> 00:00:00,182
+
+
+11
+00:00:00,182 --> 00:00:00,215
+<font size="36">FrameCnt : 8437, DiffTime : 33ms
+2021-06-15 09:04:51,126,294
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553420] [altitude: 54.938000] </font>
+
+
+12
+00:00:00,215 --> 00:00:00,215
+
+
+13
+00:00:00,215 --> 00:00:00,248
+<font size="36">FrameCnt : 8438, DiffTime : 33ms
+2021-06-15 09:04:51,159,658
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553420] [altitude: 54.938000] </font>
+
+
+14
+00:00:00,248 --> 00:00:00,248
+
+
+15
+00:00:00,248 --> 00:00:00,282
+<font size="36">FrameCnt : 8439, DiffTime : 34ms
+2021-06-15 09:04:51,193,021
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.938000] </font>
+
+
+16
+00:00:00,282 --> 00:00:00,282
+
+
+17
+00:00:00,282 --> 00:00:00,315
+<font size="36">FrameCnt : 8440, DiffTime : 33ms
+2021-06-15 09:04:51,226,388
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.938000] </font>
+
+
+18
+00:00:00,315 --> 00:00:00,315
+
+
+19
+00:00:00,315 --> 00:00:00,349
+<font size="36">FrameCnt : 8441, DiffTime : 34ms
+2021-06-15 09:04:51,259,750
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.922001] </font>
+
+
+20
+00:00:00,349 --> 00:00:00,349
+
+
+21
+00:00:00,349 --> 00:00:00,382
+<font size="36">FrameCnt : 8442, DiffTime : 33ms
+2021-06-15 09:04:51,293,115
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.922001] </font>
+
+
+22
+00:00:00,382 --> 00:00:00,382
+
+
+23
+00:00:00,382 --> 00:00:00,415
+<font size="36">FrameCnt : 8443, DiffTime : 33ms
+2021-06-15 09:04:51,326,480
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.922001] </font>
+
+
+24
+00:00:00,415 --> 00:00:00,415
+
+
+25
+00:00:00,415 --> 00:00:00,449
+<font size="36">FrameCnt : 8444, DiffTime : 34ms
+2021-06-15 09:04:51,359,845
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.922001] </font>
+
+
+26
+00:00:00,449 --> 00:00:00,449
+
+
+27
+00:00:00,449 --> 00:00:00,482
+<font size="36">FrameCnt : 8445, DiffTime : 33ms
+2021-06-15 09:04:51,393,208
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.922001] </font>
+
+
+28
+00:00:00,482 --> 00:00:00,482
+
+
+29
+00:00:00,482 --> 00:00:00,515
+<font size="36">FrameCnt : 8446, DiffTime : 33ms
+2021-06-15 09:04:51,426,579
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.922001] </font>
+
+
+30
+00:00:00,515 --> 00:00:00,515
+
+
+31
+00:00:00,515 --> 00:00:00,549
+<font size="36">FrameCnt : 8447, DiffTime : 34ms
+2021-06-15 09:04:51,459,938
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.938000] </font>
+
+
+32
+00:00:00,549 --> 00:00:00,549
+
+
+33
+00:00:00,549 --> 00:00:00,582
+<font size="36">FrameCnt : 8448, DiffTime : 33ms
+2021-06-15 09:04:51,493,303
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.938000] </font>
+
+
+34
+00:00:00,582 --> 00:00:00,582
+
+
+35
+00:00:00,582 --> 00:00:00,616
+<font size="36">FrameCnt : 8449, DiffTime : 34ms
+2021-06-15 09:04:51,526,672
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.938000] </font>
+
+
+36
+00:00:00,616 --> 00:00:00,616
+
+
+37
+00:00:00,616 --> 00:00:00,649
+<font size="36">FrameCnt : 8450, DiffTime : 33ms
+2021-06-15 09:04:51,560,032
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553421] [altitude: 54.938000] </font>
+
+
+38
+00:00:00,649 --> 00:00:00,649
+
+
+39
+00:00:00,649 --> 00:00:00,682
+<font size="36">FrameCnt : 8451, DiffTime : 33ms
+2021-06-15 09:04:51,593,399
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.938000] </font>
+
+
+40
+00:00:00,682 --> 00:00:00,682
+
+
+41
+00:00:00,682 --> 00:00:00,716
+<font size="36">FrameCnt : 8452, DiffTime : 34ms
+2021-06-15 09:04:51,626,764
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.938000] </font>
+
+
+42
+00:00:00,716 --> 00:00:00,716
+
+
+43
+00:00:00,716 --> 00:00:00,749
+<font size="36">FrameCnt : 8453, DiffTime : 33ms
+2021-06-15 09:04:51,660,126
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.935001] </font>
+
+
+44
+00:00:00,749 --> 00:00:00,749
+
+
+45
+00:00:00,749 --> 00:00:00,782
+<font size="36">FrameCnt : 8454, DiffTime : 33ms
+2021-06-15 09:04:51,693,488
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.935001] </font>
+
+
+46
+00:00:00,782 --> 00:00:00,782
+
+
+47
+00:00:00,782 --> 00:00:00,816
+<font size="36">FrameCnt : 8455, DiffTime : 34ms
+2021-06-15 09:04:51,726,854
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.935001] </font>
+
+
+48
+00:00:00,816 --> 00:00:00,816
+
+
+49
+00:00:00,816 --> 00:00:00,849
+<font size="36">FrameCnt : 8456, DiffTime : 33ms
+2021-06-15 09:04:51,760,221
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.935001] </font>
+
+
+50
+00:00:00,849 --> 00:00:00,849
+
+
+51
+00:00:00,849 --> 00:00:00,882
+<font size="36">FrameCnt : 8457, DiffTime : 33ms
+2021-06-15 09:04:51,793,583
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.935001] </font>
+
+
+52
+00:00:00,882 --> 00:00:00,882
+
+
+53
+00:00:00,882 --> 00:00:00,916
+<font size="36">FrameCnt : 8458, DiffTime : 34ms
+2021-06-15 09:04:51,826,948
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.935001] </font>
+
+
+54
+00:00:00,916 --> 00:00:00,916
+
+
+55
+00:00:00,916 --> 00:00:00,949
+<font size="36">FrameCnt : 8459, DiffTime : 33ms
+2021-06-15 09:04:51,860,316
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917999] </font>
+
+
+56
+00:00:00,949 --> 00:00:00,949
+
+
+57
+00:00:00,949 --> 00:00:00,983
+<font size="36">FrameCnt : 8460, DiffTime : 34ms
+2021-06-15 09:04:51,893,678
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917999] </font>
+
+
+58
+00:00:00,983 --> 00:00:00,983
+
+
+59
+00:00:00,983 --> 00:00:01,016
+<font size="36">FrameCnt : 8461, DiffTime : 33ms
+2021-06-15 09:04:51,927,042
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917999] </font>
+
+
+60
+00:00:01,016 --> 00:00:01,016
+
+
+61
+00:00:01,016 --> 00:00:01,049
+<font size="36">FrameCnt : 8462, DiffTime : 33ms
+2021-06-15 09:04:51,960,441
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917999] </font>
+
+
+62
+00:00:01,049 --> 00:00:01,049
+
+
+63
+00:00:01,049 --> 00:00:01,083
+<font size="36">FrameCnt : 8463, DiffTime : 34ms
+2021-06-15 09:04:51,993,772
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917999] </font>
+
+
+64
+00:00:01,083 --> 00:00:01,083
+
+
+65
+00:00:01,083 --> 00:00:01,116
+<font size="36">FrameCnt : 8464, DiffTime : 33ms
+2021-06-15 09:04:52,027,134
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917999] </font>
+
+
+66
+00:00:01,116 --> 00:00:01,116
+
+
+67
+00:00:01,116 --> 00:00:01,149
+<font size="36">FrameCnt : 8465, DiffTime : 33ms
+2021-06-15 09:04:52,060,499
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+68
+00:00:01,149 --> 00:00:01,149
+
+
+69
+00:00:01,149 --> 00:00:01,183
+<font size="36">FrameCnt : 8466, DiffTime : 34ms
+2021-06-15 09:04:52,093,863
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+70
+00:00:01,183 --> 00:00:01,183
+
+
+71
+00:00:01,183 --> 00:00:01,216
+<font size="36">FrameCnt : 8467, DiffTime : 33ms
+2021-06-15 09:04:52,127,238
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+72
+00:00:01,216 --> 00:00:01,216
+
+
+73
+00:00:01,216 --> 00:00:01,249
+<font size="36">FrameCnt : 8468, DiffTime : 33ms
+2021-06-15 09:04:52,160,594
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+74
+00:00:01,249 --> 00:00:01,249
+
+
+75
+00:00:01,249 --> 00:00:01,283
+<font size="36">FrameCnt : 8469, DiffTime : 34ms
+2021-06-15 09:04:52,193,960
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+76
+00:00:01,283 --> 00:00:01,283
+
+
+77
+00:00:01,283 --> 00:00:01,316
+<font size="36">FrameCnt : 8470, DiffTime : 33ms
+2021-06-15 09:04:52,227,324
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+78
+00:00:01,316 --> 00:00:01,316
+
+
+79
+00:00:01,316 --> 00:00:01,350
+<font size="36">FrameCnt : 8471, DiffTime : 34ms
+2021-06-15 09:04:52,260,689
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.912998] </font>
+
+
+80
+00:00:01,350 --> 00:00:01,350
+
+
+81
+00:00:01,350 --> 00:00:01,383
+<font size="36">FrameCnt : 8472, DiffTime : 33ms
+2021-06-15 09:04:52,294,074
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.912998] </font>
+
+
+82
+00:00:01,383 --> 00:00:01,383
+
+
+83
+00:00:01,383 --> 00:00:01,416
+<font size="36">FrameCnt : 8473, DiffTime : 33ms
+2021-06-15 09:04:52,327,454
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.912998] </font>
+
+
+84
+00:00:01,416 --> 00:00:01,416
+
+
+85
+00:00:01,416 --> 00:00:01,450
+<font size="36">FrameCnt : 8474, DiffTime : 34ms
+2021-06-15 09:04:52,360,780
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.912998] </font>
+
+
+86
+00:00:01,450 --> 00:00:01,450
+
+
+87
+00:00:01,450 --> 00:00:01,483
+<font size="36">FrameCnt : 8475, DiffTime : 33ms
+2021-06-15 09:04:52,394,151
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.912998] </font>
+
+
+88
+00:00:01,483 --> 00:00:01,483
+
+
+89
+00:00:01,483 --> 00:00:01,516
+<font size="36">FrameCnt : 8476, DiffTime : 33ms
+2021-06-15 09:04:52,427,508
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.912998] </font>
+
+
+90
+00:00:01,516 --> 00:00:01,516
+
+
+91
+00:00:01,516 --> 00:00:01,550
+<font size="36">FrameCnt : 8477, DiffTime : 34ms
+2021-06-15 09:04:52,460,877
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.910999] </font>
+
+
+92
+00:00:01,550 --> 00:00:01,550
+
+
+93
+00:00:01,550 --> 00:00:01,583
+<font size="36">FrameCnt : 8478, DiffTime : 33ms
+2021-06-15 09:04:52,494,240
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.910999] </font>
+
+
+94
+00:00:01,583 --> 00:00:01,583
+
+
+95
+00:00:01,583 --> 00:00:01,616
+<font size="36">FrameCnt : 8479, DiffTime : 33ms
+2021-06-15 09:04:52,527,604
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.910999] </font>
+
+
+96
+00:00:01,616 --> 00:00:01,616
+
+
+97
+00:00:01,616 --> 00:00:01,650
+<font size="36">FrameCnt : 8480, DiffTime : 34ms
+2021-06-15 09:04:52,560,970
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.910999] </font>
+
+
+98
+00:00:01,650 --> 00:00:01,650
+
+
+99
+00:00:01,650 --> 00:00:01,683
+<font size="36">FrameCnt : 8481, DiffTime : 33ms
+2021-06-15 09:04:52,594,332
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.910999] </font>
+
+
+100
+00:00:01,683 --> 00:00:01,683
+
+
+101
+00:00:01,683 --> 00:00:01,717
+<font size="36">FrameCnt : 8482, DiffTime : 34ms
+2021-06-15 09:04:52,627,698
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.910999] </font>
+
+
+102
+00:00:01,717 --> 00:00:01,717
+
+
+103
+00:00:01,717 --> 00:00:01,750
+<font size="36">FrameCnt : 8483, DiffTime : 33ms
+2021-06-15 09:04:52,661,062
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.911999] </font>
+
+
+104
+00:00:01,750 --> 00:00:01,750
+
+
+105
+00:00:01,750 --> 00:00:01,783
+<font size="36">FrameCnt : 8484, DiffTime : 33ms
+2021-06-15 09:04:52,694,438
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.911999] </font>
+
+
+106
+00:00:01,783 --> 00:00:01,783
+
+
+107
+00:00:01,783 --> 00:00:01,817
+<font size="36">FrameCnt : 8485, DiffTime : 34ms
+2021-06-15 09:04:52,727,793
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.911999] </font>
+
+
+108
+00:00:01,817 --> 00:00:01,817
+
+
+109
+00:00:01,817 --> 00:00:01,850
+<font size="36">FrameCnt : 8486, DiffTime : 33ms
+2021-06-15 09:04:52,761,155
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.911999] </font>
+
+
+110
+00:00:01,850 --> 00:00:01,850
+
+
+111
+00:00:01,850 --> 00:00:01,883
+<font size="36">FrameCnt : 8487, DiffTime : 33ms
+2021-06-15 09:04:52,794,529
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.911999] </font>
+
+
+112
+00:00:01,883 --> 00:00:01,883
+
+
+113
+00:00:01,883 --> 00:00:01,917
+<font size="36">FrameCnt : 8488, DiffTime : 34ms
+2021-06-15 09:04:52,827,885
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.911999] </font>
+
+
+114
+00:00:01,917 --> 00:00:01,917
+
+
+115
+00:00:01,917 --> 00:00:01,950
+<font size="36">FrameCnt : 8489, DiffTime : 33ms
+2021-06-15 09:04:52,861,250
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553423] [altitude: 54.914001] </font>
+
+
+116
+00:00:01,950 --> 00:00:01,950
+
+
+117
+00:00:01,950 --> 00:00:01,983
+<font size="36">FrameCnt : 8490, DiffTime : 33ms
+2021-06-15 09:04:52,894,612
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+118
+00:00:01,983 --> 00:00:01,983
+
+
+119
+00:00:01,983 --> 00:00:02,017
+<font size="36">FrameCnt : 8491, DiffTime : 34ms
+2021-06-15 09:04:52,927,977
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+120
+00:00:02,017 --> 00:00:02,017
+
+
+121
+00:00:02,017 --> 00:00:02,050
+<font size="36">FrameCnt : 8492, DiffTime : 33ms
+2021-06-15 09:04:52,961,344
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+122
+00:00:02,050 --> 00:00:02,050
+
+
+123
+00:00:02,050 --> 00:00:02,084
+<font size="36">FrameCnt : 8493, DiffTime : 34ms
+2021-06-15 09:04:52,994,709
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+124
+00:00:02,084 --> 00:00:02,084
+
+
+125
+00:00:02,084 --> 00:00:02,117
+<font size="36">FrameCnt : 8494, DiffTime : 33ms
+2021-06-15 09:04:53,028,071
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+126
+00:00:02,117 --> 00:00:02,117
+
+
+127
+00:00:02,117 --> 00:00:02,150
+<font size="36">FrameCnt : 8495, DiffTime : 33ms
+2021-06-15 09:04:53,061,440
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+128
+00:00:02,150 --> 00:00:02,150
+
+
+129
+00:00:02,150 --> 00:00:02,184
+<font size="36">FrameCnt : 8496, DiffTime : 34ms
+2021-06-15 09:04:53,094,801
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+130
+00:00:02,184 --> 00:00:02,184
+
+
+131
+00:00:02,184 --> 00:00:02,217
+<font size="36">FrameCnt : 8497, DiffTime : 33ms
+2021-06-15 09:04:53,128,164
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+132
+00:00:02,217 --> 00:00:02,217
+
+
+133
+00:00:02,217 --> 00:00:02,250
+<font size="36">FrameCnt : 8498, DiffTime : 33ms
+2021-06-15 09:04:53,161,528
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+134
+00:00:02,250 --> 00:00:02,250
+
+
+135
+00:00:02,250 --> 00:00:02,284
+<font size="36">FrameCnt : 8499, DiffTime : 34ms
+2021-06-15 09:04:53,194,894
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+136
+00:00:02,284 --> 00:00:02,284
+
+
+137
+00:00:02,284 --> 00:00:02,317
+<font size="36">FrameCnt : 8500, DiffTime : 33ms
+2021-06-15 09:04:53,228,258
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+138
+00:00:02,317 --> 00:00:02,317
+
+
+139
+00:00:02,317 --> 00:00:02,350
+<font size="36">FrameCnt : 8501, DiffTime : 33ms
+2021-06-15 09:04:53,261,623
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408098] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+140
+00:00:02,350 --> 00:00:02,350
+
+
+141
+00:00:02,350 --> 00:00:02,384
+<font size="36">FrameCnt : 8502, DiffTime : 34ms
+2021-06-15 09:04:53,294,987
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+142
+00:00:02,384 --> 00:00:02,384
+
+
+143
+00:00:02,384 --> 00:00:02,417
+<font size="36">FrameCnt : 8503, DiffTime : 33ms
+2021-06-15 09:04:53,328,359
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+144
+00:00:02,417 --> 00:00:02,417
+
+
+145
+00:00:02,417 --> 00:00:02,451
+<font size="36">FrameCnt : 8504, DiffTime : 34ms
+2021-06-15 09:04:53,361,717
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+146
+00:00:02,451 --> 00:00:02,451
+
+
+147
+00:00:02,451 --> 00:00:02,484
+<font size="36">FrameCnt : 8505, DiffTime : 33ms
+2021-06-15 09:04:53,395,081
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+148
+00:00:02,484 --> 00:00:02,484
+
+
+149
+00:00:02,484 --> 00:00:02,517
+<font size="36">FrameCnt : 8506, DiffTime : 33ms
+2021-06-15 09:04:53,428,444
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.897999] </font>
+
+
+150
+00:00:02,517 --> 00:00:02,517
+
+
+151
+00:00:02,517 --> 00:00:02,551
+<font size="36">FrameCnt : 8507, DiffTime : 34ms
+2021-06-15 09:04:53,461,811
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+152
+00:00:02,551 --> 00:00:02,551
+
+
+153
+00:00:02,551 --> 00:00:02,584
+<font size="36">FrameCnt : 8508, DiffTime : 33ms
+2021-06-15 09:04:53,495,175
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+154
+00:00:02,584 --> 00:00:02,584
+
+
+155
+00:00:02,584 --> 00:00:02,617
+<font size="36">FrameCnt : 8509, DiffTime : 33ms
+2021-06-15 09:04:53,528,540
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+156
+00:00:02,617 --> 00:00:02,617
+
+
+157
+00:00:02,617 --> 00:00:02,651
+<font size="36">FrameCnt : 8510, DiffTime : 34ms
+2021-06-15 09:04:53,561,905
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+158
+00:00:02,651 --> 00:00:02,651
+
+
+159
+00:00:02,651 --> 00:00:02,684
+<font size="36">FrameCnt : 8511, DiffTime : 33ms
+2021-06-15 09:04:53,595,271
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+160
+00:00:02,684 --> 00:00:02,684
+
+
+161
+00:00:02,684 --> 00:00:02,717
+<font size="36">FrameCnt : 8512, DiffTime : 33ms
+2021-06-15 09:04:53,628,633
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.914001] </font>
+
+
+162
+00:00:02,717 --> 00:00:02,717
+
+
+163
+00:00:02,717 --> 00:00:02,751
+<font size="36">FrameCnt : 8513, DiffTime : 34ms
+2021-06-15 09:04:53,661,999
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+164
+00:00:02,751 --> 00:00:02,751
+
+
+165
+00:00:02,751 --> 00:00:02,784
+<font size="36">FrameCnt : 8514, DiffTime : 33ms
+2021-06-15 09:04:53,695,364
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+166
+00:00:02,784 --> 00:00:02,784
+
+
+167
+00:00:02,784 --> 00:00:02,818
+<font size="36">FrameCnt : 8515, DiffTime : 34ms
+2021-06-15 09:04:53,728,727
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+168
+00:00:02,818 --> 00:00:02,818
+
+
+169
+00:00:02,818 --> 00:00:02,851
+<font size="36">FrameCnt : 8516, DiffTime : 33ms
+2021-06-15 09:04:53,762,093
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+170
+00:00:02,851 --> 00:00:02,851
+
+
+171
+00:00:02,851 --> 00:00:02,884
+<font size="36">FrameCnt : 8517, DiffTime : 33ms
+2021-06-15 09:04:53,795,455
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+172
+00:00:02,884 --> 00:00:02,884
+
+
+173
+00:00:02,884 --> 00:00:02,918
+<font size="36">FrameCnt : 8518, DiffTime : 34ms
+2021-06-15 09:04:53,828,824
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+174
+00:00:02,918 --> 00:00:02,918
+
+
+175
+00:00:02,918 --> 00:00:02,951
+<font size="36">FrameCnt : 8519, DiffTime : 33ms
+2021-06-15 09:04:53,862,186
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.926998] </font>
+
+
+176
+00:00:02,951 --> 00:00:02,951
+
+
+177
+00:00:02,951 --> 00:00:02,984
+<font size="36">FrameCnt : 8520, DiffTime : 33ms
+2021-06-15 09:04:53,895,550
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.926998] </font>
+
+
+178
+00:00:02,984 --> 00:00:02,984
+
+
+179
+00:00:02,984 --> 00:00:03,018
+<font size="36">FrameCnt : 8521, DiffTime : 34ms
+2021-06-15 09:04:53,928,915
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.926998] </font>
+
+
+180
+00:00:03,018 --> 00:00:03,018
+
+
+181
+00:00:03,018 --> 00:00:03,051
+<font size="36">FrameCnt : 8522, DiffTime : 33ms
+2021-06-15 09:04:53,962,281
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.926998] </font>
+
+
+182
+00:00:03,051 --> 00:00:03,051
+
+
+183
+00:00:03,051 --> 00:00:03,084
+<font size="36">FrameCnt : 8523, DiffTime : 33ms
+2021-06-15 09:04:53,995,644
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.926998] </font>
+
+
+184
+00:00:03,084 --> 00:00:03,084
+
+
+185
+00:00:03,084 --> 00:00:03,118
+<font size="36">FrameCnt : 8524, DiffTime : 34ms
+2021-06-15 09:04:54,029,009
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.926998] </font>
+
+
+186
+00:00:03,118 --> 00:00:03,118
+
+
+187
+00:00:03,118 --> 00:00:03,151
+<font size="36">FrameCnt : 8525, DiffTime : 33ms
+2021-06-15 09:04:54,062,373
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+188
+00:00:03,151 --> 00:00:03,151
+
+
+189
+00:00:03,151 --> 00:00:03,185
+<font size="36">FrameCnt : 8526, DiffTime : 34ms
+2021-06-15 09:04:54,095,766
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+190
+00:00:03,185 --> 00:00:03,185
+
+
+191
+00:00:03,185 --> 00:00:03,218
+<font size="36">FrameCnt : 8527, DiffTime : 33ms
+2021-06-15 09:04:54,129,102
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+192
+00:00:03,218 --> 00:00:03,218
+
+
+193
+00:00:03,218 --> 00:00:03,251
+<font size="36">FrameCnt : 8528, DiffTime : 33ms
+2021-06-15 09:04:54,162,464
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+194
+00:00:03,251 --> 00:00:03,251
+
+
+195
+00:00:03,251 --> 00:00:03,285
+<font size="36">FrameCnt : 8529, DiffTime : 34ms
+2021-06-15 09:04:54,195,831
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+196
+00:00:03,285 --> 00:00:03,285
+
+
+197
+00:00:03,285 --> 00:00:03,318
+<font size="36">FrameCnt : 8530, DiffTime : 33ms
+2021-06-15 09:04:54,229,194
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.917000] </font>
+
+
+198
+00:00:03,318 --> 00:00:03,318
+
+
+199
+00:00:03,318 --> 00:00:03,351
+<font size="36">FrameCnt : 8531, DiffTime : 33ms
+2021-06-15 09:04:54,262,565
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.949001] </font>
+
+
+200
+00:00:03,351 --> 00:00:03,351
+
+
+201
+00:00:03,351 --> 00:00:03,385
+<font size="36">FrameCnt : 8532, DiffTime : 34ms
+2021-06-15 09:04:54,295,924
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.949001] </font>
+
+
+202
+00:00:03,385 --> 00:00:03,385
+
+
+203
+00:00:03,385 --> 00:00:03,418
+<font size="36">FrameCnt : 8533, DiffTime : 33ms
+2021-06-15 09:04:54,329,290
+[iso : 100] [shutter : 1/160.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.949001] </font>
+
+
+204
+00:00:03,418 --> 00:00:03,418
+
+
+205
+00:00:03,418 --> 00:00:03,451
+<font size="36">FrameCnt : 8534, DiffTime : 33ms
+2021-06-15 09:04:54,362,656
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.949001] </font>
+
+
+206
+00:00:03,451 --> 00:00:03,451
+
+
+207
+00:00:03,451 --> 00:00:03,485
+<font size="36">FrameCnt : 8535, DiffTime : 34ms
+2021-06-15 09:04:54,396,018
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.949001] </font>
+
+
+208
+00:00:03,485 --> 00:00:03,485
+
+
+209
+00:00:03,485 --> 00:00:03,518
+<font size="36">FrameCnt : 8536, DiffTime : 33ms
+2021-06-15 09:04:54,429,382
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.949001] </font>
+
+
+210
+00:00:03,518 --> 00:00:03,518
+
+
+211
+00:00:03,518 --> 00:00:03,552
+<font size="36">FrameCnt : 8537, DiffTime : 34ms
+2021-06-15 09:04:54,462,748
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.944000] </font>
+
+
+212
+00:00:03,552 --> 00:00:03,552
+
+
+213
+00:00:03,552 --> 00:00:03,585
+<font size="36">FrameCnt : 8538, DiffTime : 33ms
+2021-06-15 09:04:54,496,111
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.944000] </font>
+
+
+214
+00:00:03,585 --> 00:00:03,585
+
+
+215
+00:00:03,585 --> 00:00:03,618
+<font size="36">FrameCnt : 8539, DiffTime : 33ms
+2021-06-15 09:04:54,529,475
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.944000] </font>
+
+
+216
+00:00:03,618 --> 00:00:03,618
+
+
+217
+00:00:03,618 --> 00:00:03,652
+<font size="36">FrameCnt : 8540, DiffTime : 34ms
+2021-06-15 09:04:54,562,840
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.944000] </font>
+
+
+218
+00:00:03,652 --> 00:00:03,652
+
+
+219
+00:00:03,652 --> 00:00:03,685
+<font size="36">FrameCnt : 8541, DiffTime : 33ms
+2021-06-15 09:04:54,596,206
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.944000] </font>
+
+
+220
+00:00:03,685 --> 00:00:03,685
+
+
+221
+00:00:03,685 --> 00:00:03,718
+<font size="36">FrameCnt : 8542, DiffTime : 33ms
+2021-06-15 09:04:54,629,569
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.944000] </font>
+
+
+222
+00:00:03,718 --> 00:00:03,718
+
+
+223
+00:00:03,718 --> 00:00:03,752
+<font size="36">FrameCnt : 8543, DiffTime : 34ms
+2021-06-15 09:04:54,662,935
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.966000] </font>
+
+
+224
+00:00:03,752 --> 00:00:03,752
+
+
+225
+00:00:03,752 --> 00:00:03,785
+<font size="36">FrameCnt : 8544, DiffTime : 33ms
+2021-06-15 09:04:54,696,299
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.966000] </font>
+
+
+226
+00:00:03,785 --> 00:00:03,785
+
+
+227
+00:00:03,785 --> 00:00:03,819
+<font size="36">FrameCnt : 8545, DiffTime : 34ms
+2021-06-15 09:04:54,729,663
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.966000] </font>
+
+
+228
+00:00:03,819 --> 00:00:03,819
+
+
+229
+00:00:03,819 --> 00:00:03,852
+<font size="36">FrameCnt : 8546, DiffTime : 33ms
+2021-06-15 09:04:54,763,030
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408099] [longtitude : -119.553422] [altitude: 54.966000] </font>
+
+
+230
+00:00:03,852 --> 00:00:03,852
+
+
+231
+00:00:03,852 --> 00:00:03,885
+<font size="36">FrameCnt : 8547, DiffTime : 33ms
+2021-06-15 09:04:54,796,392
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.966000] </font>
+
+
+232
+00:00:03,885 --> 00:00:03,885
+
+
+233
+00:00:03,885 --> 00:00:03,919
+<font size="36">FrameCnt : 8548, DiffTime : 34ms
+2021-06-15 09:04:54,829,759
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.966000] </font>
+
+
+234
+00:00:03,919 --> 00:00:03,919
+
+
+235
+00:00:03,919 --> 00:00:03,952
+<font size="36">FrameCnt : 8549, DiffTime : 33ms
+2021-06-15 09:04:54,863,122
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.979000] </font>
+
+
+236
+00:00:03,952 --> 00:00:03,952
+
+
+237
+00:00:03,952 --> 00:00:03,985
+<font size="36">FrameCnt : 8550, DiffTime : 33ms
+2021-06-15 09:04:54,896,485
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.979000] </font>
+
+
+238
+00:00:03,985 --> 00:00:03,985
+
+
+239
+00:00:03,985 --> 00:00:04,019
+<font size="36">FrameCnt : 8551, DiffTime : 34ms
+2021-06-15 09:04:54,929,852
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.979000] </font>
+
+
+240
+00:00:04,019 --> 00:00:04,019
+
+
+241
+00:00:04,019 --> 00:00:04,052
+<font size="36">FrameCnt : 8552, DiffTime : 33ms
+2021-06-15 09:04:54,963,219
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.979000] </font>
+
+
+242
+00:00:04,052 --> 00:00:04,052
+
+
+243
+00:00:04,052 --> 00:00:04,085
+<font size="36">FrameCnt : 8553, DiffTime : 33ms
+2021-06-15 09:04:54,996,579
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.979000] </font>
+
+
+244
+00:00:04,085 --> 00:00:04,085
+
+
+245
+00:00:04,085 --> 00:00:04,119
+<font size="36">FrameCnt : 8554, DiffTime : 34ms
+2021-06-15 09:04:55,029,946
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.979000] </font>
+
+
+246
+00:00:04,119 --> 00:00:04,119
+
+
+247
+00:00:04,119 --> 00:00:04,152
+<font size="36">FrameCnt : 8555, DiffTime : 33ms
+2021-06-15 09:04:55,063,309
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.988998] </font>
+
+
+248
+00:00:04,152 --> 00:00:04,152
+
+
+249
+00:00:04,152 --> 00:00:04,186
+<font size="36">FrameCnt : 8556, DiffTime : 34ms
+2021-06-15 09:04:55,096,673
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.988998] </font>
+
+
+250
+00:00:04,186 --> 00:00:04,186
+
+
+251
+00:00:04,186 --> 00:00:04,219
+<font size="36">FrameCnt : 8557, DiffTime : 33ms
+2021-06-15 09:04:55,130,040
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.988998] </font>
+
+
+252
+00:00:04,219 --> 00:00:04,219
+
+
+253
+00:00:04,219 --> 00:00:04,252
+<font size="36">FrameCnt : 8558, DiffTime : 33ms
+2021-06-15 09:04:55,163,403
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.988998] </font>
+
+
+254
+00:00:04,252 --> 00:00:04,252
+
+
+255
+00:00:04,252 --> 00:00:04,286
+<font size="36">FrameCnt : 8559, DiffTime : 34ms
+2021-06-15 09:04:55,196,767
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.988998] </font>
+
+
+256
+00:00:04,286 --> 00:00:04,286
+
+
+257
+00:00:04,286 --> 00:00:04,319
+<font size="36">FrameCnt : 8560, DiffTime : 33ms
+2021-06-15 09:04:55,230,132
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.988998] </font>
+
+
+258
+00:00:04,319 --> 00:00:04,319
+
+
+259
+00:00:04,319 --> 00:00:04,352
+<font size="36">FrameCnt : 8561, DiffTime : 33ms
+2021-06-15 09:04:55,263,495
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.986000] </font>
+
+
+260
+00:00:04,352 --> 00:00:04,352
+
+
+261
+00:00:04,352 --> 00:00:04,386
+<font size="36">FrameCnt : 8562, DiffTime : 34ms
+2021-06-15 09:04:55,296,861
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.986000] </font>
+
+
+262
+00:00:04,386 --> 00:00:04,386
+
+
+263
+00:00:04,386 --> 00:00:04,419
+<font size="36">FrameCnt : 8563, DiffTime : 33ms
+2021-06-15 09:04:55,330,228
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.986000] </font>
+
+
+264
+00:00:04,419 --> 00:00:04,419
+
+
+265
+00:00:04,419 --> 00:00:04,452
+<font size="36">FrameCnt : 8564, DiffTime : 33ms
+2021-06-15 09:04:55,363,590
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.986000] </font>
+
+
+266
+00:00:04,452 --> 00:00:04,452
+
+
+267
+00:00:04,452 --> 00:00:04,486
+<font size="36">FrameCnt : 8565, DiffTime : 34ms
+2021-06-15 09:04:55,396,954
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.986000] </font>
+
+
+268
+00:00:04,486 --> 00:00:04,486
+
+
+269
+00:00:04,486 --> 00:00:04,519
+<font size="36">FrameCnt : 8566, DiffTime : 33ms
+2021-06-15 09:04:55,430,324
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.986000] </font>
+
+
+270
+00:00:04,519 --> 00:00:04,519
+
+
+271
+00:00:04,519 --> 00:00:04,553
+<font size="36">FrameCnt : 8567, DiffTime : 34ms
+2021-06-15 09:04:55,463,684
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.009998] </font>
+
+
+272
+00:00:04,553 --> 00:00:04,553
+
+
+273
+00:00:04,553 --> 00:00:04,586
+<font size="36">FrameCnt : 8568, DiffTime : 33ms
+2021-06-15 09:04:55,497,047
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.009998] </font>
+
+
+274
+00:00:04,586 --> 00:00:04,586
+
+
+275
+00:00:04,586 --> 00:00:04,619
+<font size="36">FrameCnt : 8569, DiffTime : 33ms
+2021-06-15 09:04:55,530,439
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.009998] </font>
+
+
+276
+00:00:04,619 --> 00:00:04,619
+
+
+277
+00:00:04,619 --> 00:00:04,653
+<font size="36">FrameCnt : 8570, DiffTime : 34ms
+2021-06-15 09:04:55,563,776
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.009998] </font>
+
+
+278
+00:00:04,653 --> 00:00:04,653
+
+
+279
+00:00:04,653 --> 00:00:04,686
+<font size="36">FrameCnt : 8571, DiffTime : 33ms
+2021-06-15 09:04:55,597,142
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.009998] </font>
+
+
+280
+00:00:04,686 --> 00:00:04,686
+
+
+281
+00:00:04,686 --> 00:00:04,719
+<font size="36">FrameCnt : 8572, DiffTime : 33ms
+2021-06-15 09:04:55,630,506
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.009998] </font>
+
+
+282
+00:00:04,719 --> 00:00:04,719
+
+
+283
+00:00:04,719 --> 00:00:04,753
+<font size="36">FrameCnt : 8573, DiffTime : 34ms
+2021-06-15 09:04:55,663,871
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.998001] </font>
+
+
+284
+00:00:04,753 --> 00:00:04,753
+
+
+285
+00:00:04,753 --> 00:00:04,786
+<font size="36">FrameCnt : 8574, DiffTime : 33ms
+2021-06-15 09:04:55,697,235
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.998001] </font>
+
+
+286
+00:00:04,786 --> 00:00:04,786
+
+
+287
+00:00:04,786 --> 00:00:04,819
+<font size="36">FrameCnt : 8575, DiffTime : 33ms
+2021-06-15 09:04:55,730,599
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.998001] </font>
+
+
+288
+00:00:04,819 --> 00:00:04,819
+
+
+289
+00:00:04,819 --> 00:00:04,853
+<font size="36">FrameCnt : 8576, DiffTime : 34ms
+2021-06-15 09:04:55,763,963
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.998001] </font>
+
+
+290
+00:00:04,853 --> 00:00:04,853
+
+
+291
+00:00:04,853 --> 00:00:04,886
+<font size="36">FrameCnt : 8577, DiffTime : 33ms
+2021-06-15 09:04:55,797,328
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.998001] </font>
+
+
+292
+00:00:04,886 --> 00:00:04,886
+
+
+293
+00:00:04,886 --> 00:00:04,920
+<font size="36">FrameCnt : 8578, DiffTime : 34ms
+2021-06-15 09:04:55,830,698
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 54.998001] </font>
+
+
+294
+00:00:04,920 --> 00:00:04,920
+
+
+295
+00:00:04,920 --> 00:00:04,953
+<font size="36">FrameCnt : 8579, DiffTime : 33ms
+2021-06-15 09:04:55,864,060
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.015999] </font>
+
+
+296
+00:00:04,953 --> 00:00:04,953
+
+
+297
+00:00:04,953 --> 00:00:04,986
+<font size="36">FrameCnt : 8580, DiffTime : 33ms
+2021-06-15 09:04:55,897,434
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.015999] </font>
+
+
+298
+00:00:04,986 --> 00:00:04,986
+
+
+299
+00:00:04,986 --> 00:00:05,020
+<font size="36">FrameCnt : 8581, DiffTime : 34ms
+2021-06-15 09:04:55,930,788
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.015999] </font>
+
+
+300
+00:00:05,020 --> 00:00:05,020
+
+
+301
+00:00:05,020 --> 00:00:05,053
+<font size="36">FrameCnt : 8582, DiffTime : 33ms
+2021-06-15 09:04:55,964,150
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.015999] </font>
+
+
+302
+00:00:05,053 --> 00:00:05,053
+
+
+303
+00:00:05,053 --> 00:00:05,086
+<font size="36">FrameCnt : 8583, DiffTime : 33ms
+2021-06-15 09:04:55,997,515
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.015999] </font>
+
+
+304
+00:00:05,086 --> 00:00:05,086
+
+
+305
+00:00:05,086 --> 00:00:05,120
+<font size="36">FrameCnt : 8584, DiffTime : 34ms
+2021-06-15 09:04:56,030,881
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.015999] </font>
+
+
+306
+00:00:05,120 --> 00:00:05,120
+
+
+307
+00:00:05,120 --> 00:00:05,153
+<font size="36">FrameCnt : 8585, DiffTime : 33ms
+2021-06-15 09:04:56,064,245
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.025002] </font>
+
+
+308
+00:00:05,153 --> 00:00:05,153
+
+
+309
+00:00:05,153 --> 00:00:05,186
+<font size="36">FrameCnt : 8586, DiffTime : 33ms
+2021-06-15 09:04:56,097,609
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.025002] </font>
+
+
+310
+00:00:05,186 --> 00:00:05,186
+
+
+311
+00:00:05,186 --> 00:00:05,220
+<font size="36">FrameCnt : 8587, DiffTime : 34ms
+2021-06-15 09:04:56,130,975
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553422] [altitude: 55.025002] </font>
+
+
+312
+00:00:05,220 --> 00:00:05,220
+
+
+313
+00:00:05,220 --> 00:00:05,253
+<font size="36">FrameCnt : 8588, DiffTime : 33ms
+2021-06-15 09:04:56,164,339
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.025002] </font>
+
+
+314
+00:00:05,253 --> 00:00:05,253
+
+
+315
+00:00:05,253 --> 00:00:05,287
+<font size="36">FrameCnt : 8589, DiffTime : 34ms
+2021-06-15 09:04:56,197,702
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.025002] </font>
+
+
+316
+00:00:05,287 --> 00:00:05,287
+
+
+317
+00:00:05,287 --> 00:00:05,320
+<font size="36">FrameCnt : 8590, DiffTime : 33ms
+2021-06-15 09:04:56,231,074
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.025002] </font>
+
+
+318
+00:00:05,320 --> 00:00:05,320
+
+
+319
+00:00:05,320 --> 00:00:05,353
+<font size="36">FrameCnt : 8591, DiffTime : 33ms
+2021-06-15 09:04:56,264,436
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.026001] </font>
+
+
+320
+00:00:05,353 --> 00:00:05,353
+
+
+321
+00:00:05,353 --> 00:00:05,387
+<font size="36">FrameCnt : 8592, DiffTime : 34ms
+2021-06-15 09:04:56,297,795
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.026001] </font>
+
+
+322
+00:00:05,387 --> 00:00:05,387
+
+
+323
+00:00:05,387 --> 00:00:05,420
+<font size="36">FrameCnt : 8593, DiffTime : 33ms
+2021-06-15 09:04:56,331,167
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.026001] </font>
+
+
+324
+00:00:05,420 --> 00:00:05,420
+
+
+325
+00:00:05,420 --> 00:00:05,453
+<font size="36">FrameCnt : 8594, DiffTime : 33ms
+2021-06-15 09:04:56,364,524
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.026001] </font>
+
+
+326
+00:00:05,453 --> 00:00:05,453
+
+
+327
+00:00:05,453 --> 00:00:05,487
+<font size="36">FrameCnt : 8595, DiffTime : 34ms
+2021-06-15 09:04:56,397,890
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.026001] </font>
+
+
+328
+00:00:05,487 --> 00:00:05,487
+
+
+329
+00:00:05,487 --> 00:00:05,520
+<font size="36">FrameCnt : 8596, DiffTime : 33ms
+2021-06-15 09:04:56,431,257
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.026001] </font>
+
+
+330
+00:00:05,520 --> 00:00:05,520
+
+
+331
+00:00:05,520 --> 00:00:05,553
+<font size="36">FrameCnt : 8597, DiffTime : 33ms
+2021-06-15 09:04:56,464,620
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.048000] </font>
+
+
+332
+00:00:05,553 --> 00:00:05,553
+
+
+333
+00:00:05,553 --> 00:00:05,587
+<font size="36">FrameCnt : 8598, DiffTime : 34ms
+2021-06-15 09:04:56,497,983
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.048000] </font>
+
+
+334
+00:00:05,587 --> 00:00:05,587
+
+
+335
+00:00:05,587 --> 00:00:05,620
+<font size="36">FrameCnt : 8599, DiffTime : 33ms
+2021-06-15 09:04:56,531,349
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.048000] </font>
+
+
+336
+00:00:05,620 --> 00:00:05,620
+
+
+337
+00:00:05,620 --> 00:00:05,654
+<font size="36">FrameCnt : 8600, DiffTime : 34ms
+2021-06-15 09:04:56,564,712
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.048000] </font>
+
+
+338
+00:00:05,654 --> 00:00:05,654
+
+
+339
+00:00:05,654 --> 00:00:05,687
+<font size="36">FrameCnt : 8601, DiffTime : 33ms
+2021-06-15 09:04:56,598,076
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.048000] </font>
+
+
+340
+00:00:05,687 --> 00:00:05,687
+
+
+341
+00:00:05,687 --> 00:00:05,720
+<font size="36">FrameCnt : 8602, DiffTime : 33ms
+2021-06-15 09:04:56,631,455
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.048000] </font>
+
+
+342
+00:00:05,720 --> 00:00:05,720
+
+
+343
+00:00:05,720 --> 00:00:05,754
+<font size="36">FrameCnt : 8603, DiffTime : 34ms
+2021-06-15 09:04:56,664,806
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.066002] </font>
+
+
+344
+00:00:05,754 --> 00:00:05,754
+
+
+345
+00:00:05,754 --> 00:00:05,787
+<font size="36">FrameCnt : 8604, DiffTime : 33ms
+2021-06-15 09:04:56,698,170
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.066002] </font>
+
+
+346
+00:00:05,787 --> 00:00:05,787
+
+
+347
+00:00:05,787 --> 00:00:05,820
+<font size="36">FrameCnt : 8605, DiffTime : 33ms
+2021-06-15 09:04:56,731,539
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.066002] </font>
+
+
+348
+00:00:05,820 --> 00:00:05,820
+
+
+349
+00:00:05,820 --> 00:00:05,854
+<font size="36">FrameCnt : 8606, DiffTime : 34ms
+2021-06-15 09:04:56,764,901
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.066002] </font>
+
+
+350
+00:00:05,854 --> 00:00:05,854
+
+
+351
+00:00:05,854 --> 00:00:05,887
+<font size="36">FrameCnt : 8607, DiffTime : 33ms
+2021-06-15 09:04:56,798,264
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.066002] </font>
+
+
+352
+00:00:05,887 --> 00:00:05,887
+
+
+353
+00:00:05,887 --> 00:00:05,920
+<font size="36">FrameCnt : 8608, DiffTime : 33ms
+2021-06-15 09:04:56,831,629
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.066002] </font>
+
+
+354
+00:00:05,920 --> 00:00:05,920
+
+
+355
+00:00:05,920 --> 00:00:05,954
+<font size="36">FrameCnt : 8609, DiffTime : 34ms
+2021-06-15 09:04:56,864,994
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.058998] </font>
+
+
+356
+00:00:05,954 --> 00:00:05,954
+
+
+357
+00:00:05,954 --> 00:00:05,987
+<font size="36">FrameCnt : 8610, DiffTime : 33ms
+2021-06-15 09:04:56,898,359
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.058998] </font>
+
+
+358
+00:00:05,987 --> 00:00:05,987
+
+
+359
+00:00:05,987 --> 00:00:06,021
+<font size="36">FrameCnt : 8611, DiffTime : 34ms
+2021-06-15 09:04:56,931,722
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.058998] </font>
+
+
+360
+00:00:06,021 --> 00:00:06,021
+
+
+361
+00:00:06,021 --> 00:00:06,054
+<font size="36">FrameCnt : 8612, DiffTime : 33ms
+2021-06-15 09:04:56,965,087
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.058998] </font>
+
+
+362
+00:00:06,054 --> 00:00:06,054
+
+
+363
+00:00:06,054 --> 00:00:06,087
+<font size="36">FrameCnt : 8613, DiffTime : 33ms
+2021-06-15 09:04:56,998,452
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.058998] </font>
+
+
+364
+00:00:06,087 --> 00:00:06,087
+
+
+365
+00:00:06,087 --> 00:00:06,121
+<font size="36">FrameCnt : 8614, DiffTime : 34ms
+2021-06-15 09:04:57,031,817
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.058998] </font>
+
+
+366
+00:00:06,121 --> 00:00:06,121
+
+
+367
+00:00:06,121 --> 00:00:06,154
+<font size="36">FrameCnt : 8615, DiffTime : 33ms
+2021-06-15 09:04:57,065,181
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.068001] </font>
+
+
+368
+00:00:06,154 --> 00:00:06,154
+
+
+369
+00:00:06,154 --> 00:00:06,187
+<font size="36">FrameCnt : 8616, DiffTime : 33ms
+2021-06-15 09:04:57,098,544
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.068001] </font>
+
+
+370
+00:00:06,187 --> 00:00:06,187
+
+
+371
+00:00:06,187 --> 00:00:06,221
+<font size="36">FrameCnt : 8617, DiffTime : 34ms
+2021-06-15 09:04:57,131,912
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.068001] </font>
+
+
+372
+00:00:06,221 --> 00:00:06,221
+
+
+373
+00:00:06,221 --> 00:00:06,254
+<font size="36">FrameCnt : 8618, DiffTime : 33ms
+2021-06-15 09:04:57,165,275
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.068001] </font>
+
+
+374
+00:00:06,254 --> 00:00:06,254
+
+
+375
+00:00:06,254 --> 00:00:06,287
+<font size="36">FrameCnt : 8619, DiffTime : 33ms
+2021-06-15 09:04:57,198,638
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.068001] </font>
+
+
+376
+00:00:06,287 --> 00:00:06,287
+
+
+377
+00:00:06,287 --> 00:00:06,321
+<font size="36">FrameCnt : 8620, DiffTime : 34ms
+2021-06-15 09:04:57,232,004
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.068001] </font>
+
+
+378
+00:00:06,321 --> 00:00:06,321
+
+
+379
+00:00:06,321 --> 00:00:06,354
+<font size="36">FrameCnt : 8621, DiffTime : 33ms
+2021-06-15 09:04:57,265,367
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.077999] </font>
+
+
+380
+00:00:06,354 --> 00:00:06,354
+
+
+381
+00:00:06,354 --> 00:00:06,388
+<font size="36">FrameCnt : 8622, DiffTime : 34ms
+2021-06-15 09:04:57,298,744
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.077999] </font>
+
+
+382
+00:00:06,388 --> 00:00:06,388
+
+
+383
+00:00:06,388 --> 00:00:06,421
+<font size="36">FrameCnt : 8623, DiffTime : 33ms
+2021-06-15 09:04:57,332,102
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.077999] </font>
+
+
+384
+00:00:06,421 --> 00:00:06,421
+
+
+385
+00:00:06,421 --> 00:00:06,454
+<font size="36">FrameCnt : 8624, DiffTime : 33ms
+2021-06-15 09:04:57,365,461
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077999] </font>
+
+
+386
+00:00:06,454 --> 00:00:06,454
+
+
+387
+00:00:06,454 --> 00:00:06,488
+<font size="36">FrameCnt : 8625, DiffTime : 34ms
+2021-06-15 09:04:57,398,827
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077999] </font>
+
+
+388
+00:00:06,488 --> 00:00:06,488
+
+
+389
+00:00:06,488 --> 00:00:06,521
+<font size="36">FrameCnt : 8626, DiffTime : 33ms
+2021-06-15 09:04:57,432,192
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077999] </font>
+
+
+390
+00:00:06,521 --> 00:00:06,521
+
+
+391
+00:00:06,521 --> 00:00:06,554
+<font size="36">FrameCnt : 8627, DiffTime : 33ms
+2021-06-15 09:04:57,465,554
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077000] </font>
+
+
+392
+00:00:06,554 --> 00:00:06,554
+
+
+393
+00:00:06,554 --> 00:00:06,588
+<font size="36">FrameCnt : 8628, DiffTime : 34ms
+2021-06-15 09:04:57,498,920
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077000] </font>
+
+
+394
+00:00:06,588 --> 00:00:06,588
+
+
+395
+00:00:06,588 --> 00:00:06,621
+<font size="36">FrameCnt : 8629, DiffTime : 33ms
+2021-06-15 09:04:57,532,287
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077000] </font>
+
+
+396
+00:00:06,621 --> 00:00:06,621
+
+
+397
+00:00:06,621 --> 00:00:06,654
+<font size="36">FrameCnt : 8630, DiffTime : 33ms
+2021-06-15 09:04:57,565,649
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077000] </font>
+
+
+398
+00:00:06,654 --> 00:00:06,654
+
+
+399
+00:00:06,654 --> 00:00:06,688
+<font size="36">FrameCnt : 8631, DiffTime : 34ms
+2021-06-15 09:04:57,599,016
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077000] </font>
+
+
+400
+00:00:06,688 --> 00:00:06,688
+
+
+401
+00:00:06,688 --> 00:00:06,721
+<font size="36">FrameCnt : 8632, DiffTime : 33ms
+2021-06-15 09:04:57,632,381
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.077000] </font>
+
+
+402
+00:00:06,721 --> 00:00:06,721
+
+
+403
+00:00:06,721 --> 00:00:06,755
+<font size="36">FrameCnt : 8633, DiffTime : 34ms
+2021-06-15 09:04:57,665,743
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+404
+00:00:06,755 --> 00:00:06,755
+
+
+405
+00:00:06,755 --> 00:00:06,788
+<font size="36">FrameCnt : 8634, DiffTime : 33ms
+2021-06-15 09:04:57,699,106
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+406
+00:00:06,788 --> 00:00:06,788
+
+
+407
+00:00:06,788 --> 00:00:06,821
+<font size="36">FrameCnt : 8635, DiffTime : 33ms
+2021-06-15 09:04:57,732,472
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+408
+00:00:06,821 --> 00:00:06,821
+
+
+409
+00:00:06,821 --> 00:00:06,855
+<font size="36">FrameCnt : 8636, DiffTime : 34ms
+2021-06-15 09:04:57,765,844
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+410
+00:00:06,855 --> 00:00:06,855
+
+
+411
+00:00:06,855 --> 00:00:06,888
+<font size="36">FrameCnt : 8637, DiffTime : 33ms
+2021-06-15 09:04:57,799,204
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+412
+00:00:06,888 --> 00:00:06,888
+
+
+413
+00:00:06,888 --> 00:00:06,921
+<font size="36">FrameCnt : 8638, DiffTime : 33ms
+2021-06-15 09:04:57,832,566
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+414
+00:00:06,921 --> 00:00:06,921
+
+
+415
+00:00:06,921 --> 00:00:06,955
+<font size="36">FrameCnt : 8639, DiffTime : 34ms
+2021-06-15 09:04:57,865,930
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+416
+00:00:06,955 --> 00:00:06,955
+
+
+417
+00:00:06,955 --> 00:00:06,988
+<font size="36">FrameCnt : 8640, DiffTime : 33ms
+2021-06-15 09:04:57,899,303
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+418
+00:00:06,988 --> 00:00:06,988
+
+
+419
+00:00:06,988 --> 00:00:07,021
+<font size="36">FrameCnt : 8641, DiffTime : 33ms
+2021-06-15 09:04:57,932,660
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+420
+00:00:07,021 --> 00:00:07,021
+
+
+421
+00:00:07,021 --> 00:00:07,055
+<font size="36">FrameCnt : 8642, DiffTime : 34ms
+2021-06-15 09:04:57,966,024
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+422
+00:00:07,055 --> 00:00:07,055
+
+
+423
+00:00:07,055 --> 00:00:07,088
+<font size="36">FrameCnt : 8643, DiffTime : 33ms
+2021-06-15 09:04:57,999,391
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+424
+00:00:07,088 --> 00:00:07,088
+
+
+425
+00:00:07,088 --> 00:00:07,122
+<font size="36">FrameCnt : 8644, DiffTime : 34ms
+2021-06-15 09:04:58,032,753
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+426
+00:00:07,122 --> 00:00:07,122
+
+
+427
+00:00:07,122 --> 00:00:07,155
+<font size="36">FrameCnt : 8645, DiffTime : 33ms
+2021-06-15 09:04:58,066,116
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+428
+00:00:07,155 --> 00:00:07,155
+
+
+429
+00:00:07,155 --> 00:00:07,188
+<font size="36">FrameCnt : 8646, DiffTime : 33ms
+2021-06-15 09:04:58,099,488
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+430
+00:00:07,188 --> 00:00:07,188
+
+
+431
+00:00:07,188 --> 00:00:07,222
+<font size="36">FrameCnt : 8647, DiffTime : 34ms
+2021-06-15 09:04:58,132,848
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+432
+00:00:07,222 --> 00:00:07,222
+
+
+433
+00:00:07,222 --> 00:00:07,255
+<font size="36">FrameCnt : 8648, DiffTime : 33ms
+2021-06-15 09:04:58,166,221
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+434
+00:00:07,255 --> 00:00:07,255
+
+
+435
+00:00:07,255 --> 00:00:07,288
+<font size="36">FrameCnt : 8649, DiffTime : 33ms
+2021-06-15 09:04:58,199,574
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+436
+00:00:07,288 --> 00:00:07,288
+
+
+437
+00:00:07,288 --> 00:00:07,322
+<font size="36">FrameCnt : 8650, DiffTime : 34ms
+2021-06-15 09:04:58,232,942
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+438
+00:00:07,322 --> 00:00:07,322
+
+
+439
+00:00:07,322 --> 00:00:07,355
+<font size="36">FrameCnt : 8651, DiffTime : 33ms
+2021-06-15 09:04:58,266,304
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.102001] </font>
+
+
+440
+00:00:07,355 --> 00:00:07,355
+
+
+441
+00:00:07,355 --> 00:00:07,389
+<font size="36">FrameCnt : 8652, DiffTime : 34ms
+2021-06-15 09:04:58,299,669
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.102001] </font>
+
+
+442
+00:00:07,389 --> 00:00:07,389
+
+
+443
+00:00:07,389 --> 00:00:07,422
+<font size="36">FrameCnt : 8653, DiffTime : 33ms
+2021-06-15 09:04:58,333,034
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.102001] </font>
+
+
+444
+00:00:07,422 --> 00:00:07,422
+
+
+445
+00:00:07,422 --> 00:00:07,455
+<font size="36">FrameCnt : 8654, DiffTime : 33ms
+2021-06-15 09:04:58,366,399
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.102001] </font>
+
+
+446
+00:00:07,455 --> 00:00:07,455
+
+
+447
+00:00:07,455 --> 00:00:07,489
+<font size="36">FrameCnt : 8655, DiffTime : 34ms
+2021-06-15 09:04:58,399,761
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.102001] </font>
+
+
+448
+00:00:07,489 --> 00:00:07,489
+
+
+449
+00:00:07,489 --> 00:00:07,522
+<font size="36">FrameCnt : 8656, DiffTime : 33ms
+2021-06-15 09:04:58,433,128
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.102001] </font>
+
+
+450
+00:00:07,522 --> 00:00:07,522
+
+
+451
+00:00:07,522 --> 00:00:07,555
+<font size="36">FrameCnt : 8657, DiffTime : 33ms
+2021-06-15 09:04:58,466,491
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.092999] </font>
+
+
+452
+00:00:07,555 --> 00:00:07,555
+
+
+453
+00:00:07,555 --> 00:00:07,589
+<font size="36">FrameCnt : 8658, DiffTime : 34ms
+2021-06-15 09:04:58,499,857
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.092999] </font>
+
+
+454
+00:00:07,589 --> 00:00:07,589
+
+
+455
+00:00:07,589 --> 00:00:07,622
+<font size="36">FrameCnt : 8659, DiffTime : 33ms
+2021-06-15 09:04:58,533,221
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.092999] </font>
+
+
+456
+00:00:07,622 --> 00:00:07,622
+
+
+457
+00:00:07,622 --> 00:00:07,655
+<font size="36">FrameCnt : 8660, DiffTime : 33ms
+2021-06-15 09:04:58,566,585
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.092999] </font>
+
+
+458
+00:00:07,655 --> 00:00:07,655
+
+
+459
+00:00:07,655 --> 00:00:07,689
+<font size="36">FrameCnt : 8661, DiffTime : 34ms
+2021-06-15 09:04:58,599,948
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.092999] </font>
+
+
+460
+00:00:07,689 --> 00:00:07,689
+
+
+461
+00:00:07,689 --> 00:00:07,722
+<font size="36">FrameCnt : 8662, DiffTime : 33ms
+2021-06-15 09:04:58,633,316
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.092999] </font>
+
+
+462
+00:00:07,722 --> 00:00:07,722
+
+
+463
+00:00:07,722 --> 00:00:07,756
+<font size="36">FrameCnt : 8663, DiffTime : 34ms
+2021-06-15 09:04:58,666,682
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.090000] </font>
+
+
+464
+00:00:07,756 --> 00:00:07,756
+
+
+465
+00:00:07,756 --> 00:00:07,789
+<font size="36">FrameCnt : 8664, DiffTime : 33ms
+2021-06-15 09:04:58,700,054
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.090000] </font>
+
+
+466
+00:00:07,789 --> 00:00:07,789
+
+
+467
+00:00:07,789 --> 00:00:07,822
+<font size="36">FrameCnt : 8665, DiffTime : 33ms
+2021-06-15 09:04:58,733,449
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408100] [longtitude : -119.553423] [altitude: 55.090000] </font>
+
+
+468
+00:00:07,822 --> 00:00:07,822
+
+
+469
+00:00:07,822 --> 00:00:07,856
+<font size="36">FrameCnt : 8666, DiffTime : 34ms
+2021-06-15 09:04:58,766,775
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.090000] </font>
+
+
+470
+00:00:07,856 --> 00:00:07,856
+
+
+471
+00:00:07,856 --> 00:00:07,889
+<font size="36">FrameCnt : 8667, DiffTime : 33ms
+2021-06-15 09:04:58,800,139
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.090000] </font>
+
+
+472
+00:00:07,889 --> 00:00:07,889
+
+
+473
+00:00:07,889 --> 00:00:07,922
+<font size="36">FrameCnt : 8668, DiffTime : 33ms
+2021-06-15 09:04:58,833,509
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.090000] </font>
+
+
+474
+00:00:07,922 --> 00:00:07,922
+
+
+475
+00:00:07,922 --> 00:00:07,956
+<font size="36">FrameCnt : 8669, DiffTime : 34ms
+2021-06-15 09:04:58,866,872
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+476
+00:00:07,956 --> 00:00:07,956
+
+
+477
+00:00:07,956 --> 00:00:07,989
+<font size="36">FrameCnt : 8670, DiffTime : 33ms
+2021-06-15 09:04:58,900,238
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+478
+00:00:07,989 --> 00:00:07,989
+
+
+479
+00:00:07,989 --> 00:00:08,022
+<font size="36">FrameCnt : 8671, DiffTime : 33ms
+2021-06-15 09:04:58,933,596
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+480
+00:00:08,022 --> 00:00:08,022
+
+
+481
+00:00:08,022 --> 00:00:08,056
+<font size="36">FrameCnt : 8672, DiffTime : 34ms
+2021-06-15 09:04:58,966,960
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+482
+00:00:08,056 --> 00:00:08,056
+
+
+483
+00:00:08,056 --> 00:00:08,089
+<font size="36">FrameCnt : 8673, DiffTime : 33ms
+2021-06-15 09:04:59,000,325
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+484
+00:00:08,089 --> 00:00:08,089
+
+
+485
+00:00:08,089 --> 00:00:08,123
+<font size="36">FrameCnt : 8674, DiffTime : 34ms
+2021-06-15 09:04:59,033,690
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084000] </font>
+
+
+486
+00:00:08,123 --> 00:00:08,123
+
+
+487
+00:00:08,123 --> 00:00:08,156
+<font size="36">FrameCnt : 8675, DiffTime : 33ms
+2021-06-15 09:04:59,067,053
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+488
+00:00:08,156 --> 00:00:08,156
+
+
+489
+00:00:08,156 --> 00:00:08,189
+<font size="36">FrameCnt : 8676, DiffTime : 33ms
+2021-06-15 09:04:59,100,439
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+490
+00:00:08,189 --> 00:00:08,189
+
+
+491
+00:00:08,189 --> 00:00:08,223
+<font size="36">FrameCnt : 8677, DiffTime : 34ms
+2021-06-15 09:04:59,133,782
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+492
+00:00:08,223 --> 00:00:08,223
+
+
+493
+00:00:08,223 --> 00:00:08,256
+<font size="36">FrameCnt : 8678, DiffTime : 33ms
+2021-06-15 09:04:59,167,147
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+494
+00:00:08,256 --> 00:00:08,256
+
+
+495
+00:00:08,256 --> 00:00:08,289
+<font size="36">FrameCnt : 8679, DiffTime : 33ms
+2021-06-15 09:04:59,200,512
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+496
+00:00:08,289 --> 00:00:08,289
+
+
+497
+00:00:08,289 --> 00:00:08,323
+<font size="36">FrameCnt : 8680, DiffTime : 34ms
+2021-06-15 09:04:59,233,875
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+498
+00:00:08,323 --> 00:00:08,323
+
+
+499
+00:00:08,323 --> 00:00:08,356
+<font size="36">FrameCnt : 8681, DiffTime : 33ms
+2021-06-15 09:04:59,267,241
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+500
+00:00:08,356 --> 00:00:08,356
+
+
+501
+00:00:08,356 --> 00:00:08,389
+<font size="36">FrameCnt : 8682, DiffTime : 33ms
+2021-06-15 09:04:59,300,608
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+502
+00:00:08,389 --> 00:00:08,389
+
+
+503
+00:00:08,389 --> 00:00:08,423
+<font size="36">FrameCnt : 8683, DiffTime : 34ms
+2021-06-15 09:04:59,333,972
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+504
+00:00:08,423 --> 00:00:08,423
+
+
+505
+00:00:08,423 --> 00:00:08,456
+<font size="36">FrameCnt : 8684, DiffTime : 33ms
+2021-06-15 09:04:59,367,334
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+506
+00:00:08,456 --> 00:00:08,456
+
+
+507
+00:00:08,456 --> 00:00:08,490
+<font size="36">FrameCnt : 8685, DiffTime : 34ms
+2021-06-15 09:04:59,400,709
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+508
+00:00:08,490 --> 00:00:08,490
+
+
+509
+00:00:08,490 --> 00:00:08,523
+<font size="36">FrameCnt : 8686, DiffTime : 33ms
+2021-06-15 09:04:59,434,065
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.083000] </font>
+
+
+510
+00:00:08,523 --> 00:00:08,523
+
+
+511
+00:00:08,523 --> 00:00:08,556
+<font size="36">FrameCnt : 8687, DiffTime : 33ms
+2021-06-15 09:04:59,467,427
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.080002] </font>
+
+
+512
+00:00:08,556 --> 00:00:08,556
+
+
+513
+00:00:08,556 --> 00:00:08,590
+<font size="36">FrameCnt : 8688, DiffTime : 34ms
+2021-06-15 09:04:59,500,795
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.080002] </font>
+
+
+514
+00:00:08,590 --> 00:00:08,590
+
+
+515
+00:00:08,590 --> 00:00:08,623
+<font size="36">FrameCnt : 8689, DiffTime : 33ms
+2021-06-15 09:04:59,534,159
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.080002] </font>
+
+
+516
+00:00:08,623 --> 00:00:08,623
+
+
+517
+00:00:08,623 --> 00:00:08,656
+<font size="36">FrameCnt : 8690, DiffTime : 33ms
+2021-06-15 09:04:59,567,519
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.080002] </font>
+
+
+518
+00:00:08,656 --> 00:00:08,656
+
+
+519
+00:00:08,656 --> 00:00:08,690
+<font size="36">FrameCnt : 8691, DiffTime : 34ms
+2021-06-15 09:04:59,600,887
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.080002] </font>
+
+
+520
+00:00:08,690 --> 00:00:08,690
+
+
+521
+00:00:08,690 --> 00:00:08,723
+<font size="36">FrameCnt : 8692, DiffTime : 33ms
+2021-06-15 09:04:59,634,251
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.080002] </font>
+
+
+522
+00:00:08,723 --> 00:00:08,723
+
+
+523
+00:00:08,723 --> 00:00:08,756
+<font size="36">FrameCnt : 8693, DiffTime : 33ms
+2021-06-15 09:04:59,667,616
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.095001] </font>
+
+
+524
+00:00:08,756 --> 00:00:08,756
+
+
+525
+00:00:08,756 --> 00:00:08,790
+<font size="36">FrameCnt : 8694, DiffTime : 34ms
+2021-06-15 09:04:59,700,981
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.095001] </font>
+
+
+526
+00:00:08,790 --> 00:00:08,790
+
+
+527
+00:00:08,790 --> 00:00:08,823
+<font size="36">FrameCnt : 8695, DiffTime : 33ms
+2021-06-15 09:04:59,734,345
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.095001] </font>
+
+
+528
+00:00:08,823 --> 00:00:08,823
+
+
+529
+00:00:08,823 --> 00:00:08,857
+<font size="36">FrameCnt : 8696, DiffTime : 34ms
+2021-06-15 09:04:59,767,707
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.095001] </font>
+
+
+530
+00:00:08,857 --> 00:00:08,857
+
+
+531
+00:00:08,857 --> 00:00:08,890
+<font size="36">FrameCnt : 8697, DiffTime : 33ms
+2021-06-15 09:04:59,801,097
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.095001] </font>
+
+
+532
+00:00:08,890 --> 00:00:08,890
+
+
+533
+00:00:08,890 --> 00:00:08,923
+<font size="36">FrameCnt : 8698, DiffTime : 33ms
+2021-06-15 09:04:59,834,439
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.095001] </font>
+
+
+534
+00:00:08,923 --> 00:00:08,923
+
+
+535
+00:00:08,923 --> 00:00:08,957
+<font size="36">FrameCnt : 8699, DiffTime : 34ms
+2021-06-15 09:04:59,867,803
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.095001] </font>
+
+
+536
+00:00:08,957 --> 00:00:08,957
+
+
+537
+00:00:08,957 --> 00:00:08,990
+<font size="36">FrameCnt : 8700, DiffTime : 33ms
+2021-06-15 09:04:59,901,170
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.095001] </font>
+
+
+538
+00:00:08,990 --> 00:00:08,990
+
+
+539
+00:00:08,990 --> 00:00:09,023
+<font size="36">FrameCnt : 8701, DiffTime : 33ms
+2021-06-15 09:04:59,934,531
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.095001] </font>
+
+
+540
+00:00:09,023 --> 00:00:09,023
+
+
+541
+00:00:09,023 --> 00:00:09,057
+<font size="36">FrameCnt : 8702, DiffTime : 34ms
+2021-06-15 09:04:59,967,895
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.095001] </font>
+
+
+542
+00:00:09,057 --> 00:00:09,057
+
+
+543
+00:00:09,057 --> 00:00:09,090
+<font size="36">FrameCnt : 8703, DiffTime : 33ms
+2021-06-15 09:05:00,001,271
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.095001] </font>
+
+
+544
+00:00:09,090 --> 00:00:09,090
+
+
+545
+00:00:09,090 --> 00:00:09,123
+<font size="36">FrameCnt : 8704, DiffTime : 33ms
+2021-06-15 09:05:00,034,626
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.095001] </font>
+
+
+546
+00:00:09,123 --> 00:00:09,123
+
+
+547
+00:00:09,123 --> 00:00:09,157
+<font size="36">FrameCnt : 8705, DiffTime : 34ms
+2021-06-15 09:05:00,067,988
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.078999] </font>
+
+
+548
+00:00:09,157 --> 00:00:09,157
+
+
+549
+00:00:09,157 --> 00:00:09,190
+<font size="36">FrameCnt : 8706, DiffTime : 33ms
+2021-06-15 09:05:00,101,354
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.078999] </font>
+
+
+550
+00:00:09,190 --> 00:00:09,190
+
+
+551
+00:00:09,190 --> 00:00:09,224
+<font size="36">FrameCnt : 8707, DiffTime : 34ms
+2021-06-15 09:05:00,134,719
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.078999] </font>
+
+
+552
+00:00:09,224 --> 00:00:09,224
+
+
+553
+00:00:09,224 --> 00:00:09,257
+<font size="36">FrameCnt : 8708, DiffTime : 33ms
+2021-06-15 09:05:00,168,084
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.078999] </font>
+
+
+554
+00:00:09,257 --> 00:00:09,257
+
+
+555
+00:00:09,257 --> 00:00:09,290
+<font size="36">FrameCnt : 8709, DiffTime : 33ms
+2021-06-15 09:05:00,201,452
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.078999] </font>
+
+
+556
+00:00:09,290 --> 00:00:09,290
+
+
+557
+00:00:09,290 --> 00:00:09,324
+<font size="36">FrameCnt : 8710, DiffTime : 34ms
+2021-06-15 09:05:00,234,816
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.078999] </font>
+
+
+558
+00:00:09,324 --> 00:00:09,324
+
+
+559
+00:00:09,324 --> 00:00:09,357
+<font size="36">FrameCnt : 8711, DiffTime : 33ms
+2021-06-15 09:05:00,268,177
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.071999] </font>
+
+
+560
+00:00:09,357 --> 00:00:09,357
+
+
+561
+00:00:09,357 --> 00:00:09,390
+<font size="36">FrameCnt : 8712, DiffTime : 33ms
+2021-06-15 09:05:00,301,541
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.071999] </font>
+
+
+562
+00:00:09,390 --> 00:00:09,390
+
+
+563
+00:00:09,390 --> 00:00:09,424
+<font size="36">FrameCnt : 8713, DiffTime : 34ms
+2021-06-15 09:05:00,334,908
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.071999] </font>
+
+
+564
+00:00:09,424 --> 00:00:09,424
+
+
+565
+00:00:09,424 --> 00:00:09,457
+<font size="36">FrameCnt : 8714, DiffTime : 33ms
+2021-06-15 09:05:00,368,272
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.071999] </font>
+
+
+566
+00:00:09,457 --> 00:00:09,457
+
+
+567
+00:00:09,457 --> 00:00:09,490
+<font size="36">FrameCnt : 8715, DiffTime : 33ms
+2021-06-15 09:05:00,401,639
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.071999] </font>
+
+
+568
+00:00:09,490 --> 00:00:09,490
+
+
+569
+00:00:09,490 --> 00:00:09,524
+<font size="36">FrameCnt : 8716, DiffTime : 34ms
+2021-06-15 09:05:00,435,007
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.071999] </font>
+
+
+570
+00:00:09,524 --> 00:00:09,524
+
+
+571
+00:00:09,524 --> 00:00:09,557
+<font size="36">FrameCnt : 8717, DiffTime : 33ms
+2021-06-15 09:05:00,468,364
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+572
+00:00:09,557 --> 00:00:09,557
+
+
+573
+00:00:09,557 --> 00:00:09,591
+<font size="36">FrameCnt : 8718, DiffTime : 34ms
+2021-06-15 09:05:00,501,729
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+574
+00:00:09,591 --> 00:00:09,591
+
+
+575
+00:00:09,591 --> 00:00:09,624
+<font size="36">FrameCnt : 8719, DiffTime : 33ms
+2021-06-15 09:05:00,535,097
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+576
+00:00:09,624 --> 00:00:09,624
+
+
+577
+00:00:09,624 --> 00:00:09,657
+<font size="36">FrameCnt : 8720, DiffTime : 33ms
+2021-06-15 09:05:00,568,455
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+578
+00:00:09,657 --> 00:00:09,657
+
+
+579
+00:00:09,657 --> 00:00:09,691
+<font size="36">FrameCnt : 8721, DiffTime : 34ms
+2021-06-15 09:05:00,601,828
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+580
+00:00:09,691 --> 00:00:09,691
+
+
+581
+00:00:09,691 --> 00:00:09,724
+<font size="36">FrameCnt : 8722, DiffTime : 33ms
+2021-06-15 09:05:00,635,188
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+582
+00:00:09,724 --> 00:00:09,724
+
+
+583
+00:00:09,724 --> 00:00:09,757
+<font size="36">FrameCnt : 8723, DiffTime : 33ms
+2021-06-15 09:05:00,668,553
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+584
+00:00:09,757 --> 00:00:09,757
+
+
+585
+00:00:09,757 --> 00:00:09,791
+<font size="36">FrameCnt : 8724, DiffTime : 34ms
+2021-06-15 09:05:00,701,916
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+586
+00:00:09,791 --> 00:00:09,791
+
+
+587
+00:00:09,791 --> 00:00:09,824
+<font size="36">FrameCnt : 8725, DiffTime : 33ms
+2021-06-15 09:05:00,735,282
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+588
+00:00:09,824 --> 00:00:09,824
+
+
+589
+00:00:09,824 --> 00:00:09,857
+<font size="36">FrameCnt : 8726, DiffTime : 33ms
+2021-06-15 09:05:00,768,646
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+590
+00:00:09,857 --> 00:00:09,857
+
+
+591
+00:00:09,857 --> 00:00:09,891
+<font size="36">FrameCnt : 8727, DiffTime : 34ms
+2021-06-15 09:05:00,802,010
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+592
+00:00:09,891 --> 00:00:09,891
+
+
+593
+00:00:09,891 --> 00:00:09,924
+<font size="36">FrameCnt : 8728, DiffTime : 33ms
+2021-06-15 09:05:00,835,374
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.082001] </font>
+
+
+594
+00:00:09,924 --> 00:00:09,924
+
+
+595
+00:00:09,924 --> 00:00:09,958
+<font size="36">FrameCnt : 8729, DiffTime : 34ms
+2021-06-15 09:05:00,868,737
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+596
+00:00:09,958 --> 00:00:09,958
+
+
+597
+00:00:09,958 --> 00:00:09,991
+<font size="36">FrameCnt : 8730, DiffTime : 33ms
+2021-06-15 09:05:00,902,109
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+598
+00:00:09,991 --> 00:00:09,991
+
+
+599
+00:00:09,991 --> 00:00:10,024
+<font size="36">FrameCnt : 8731, DiffTime : 33ms
+2021-06-15 09:05:00,935,467
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+600
+00:00:10,024 --> 00:00:10,024
+
+
+601
+00:00:10,024 --> 00:00:10,058
+<font size="36">FrameCnt : 8732, DiffTime : 34ms
+2021-06-15 09:05:00,968,832
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+602
+00:00:10,058 --> 00:00:10,058
+
+
+603
+00:00:10,058 --> 00:00:10,091
+<font size="36">FrameCnt : 8733, DiffTime : 33ms
+2021-06-15 09:05:01,002,196
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+604
+00:00:10,091 --> 00:00:10,091
+
+
+605
+00:00:10,091 --> 00:00:10,124
+<font size="36">FrameCnt : 8734, DiffTime : 33ms
+2021-06-15 09:05:01,035,559
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.091000] </font>
+
+
+606
+00:00:10,124 --> 00:00:10,124
+
+
+607
+00:00:10,124 --> 00:00:10,158
+<font size="36">FrameCnt : 8735, DiffTime : 34ms
+2021-06-15 09:05:01,068,925
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.088001] </font>
+
+
+608
+00:00:10,158 --> 00:00:10,158
+
+
+609
+00:00:10,158 --> 00:00:10,191
+<font size="36">FrameCnt : 8736, DiffTime : 33ms
+2021-06-15 09:05:01,102,292
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.088001] </font>
+
+
+610
+00:00:10,191 --> 00:00:10,191
+
+
+611
+00:00:10,191 --> 00:00:10,224
+<font size="36">FrameCnt : 8737, DiffTime : 33ms
+2021-06-15 09:05:01,135,657
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.088001] </font>
+
+
+612
+00:00:10,224 --> 00:00:10,224
+
+
+613
+00:00:10,224 --> 00:00:10,258
+<font size="36">FrameCnt : 8738, DiffTime : 34ms
+2021-06-15 09:05:01,169,019
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.088001] </font>
+
+
+614
+00:00:10,258 --> 00:00:10,258
+
+
+615
+00:00:10,258 --> 00:00:10,291
+<font size="36">FrameCnt : 8739, DiffTime : 33ms
+2021-06-15 09:05:01,202,385
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.088001] </font>
+
+
+616
+00:00:10,291 --> 00:00:10,291
+
+
+617
+00:00:10,291 --> 00:00:10,325
+<font size="36">FrameCnt : 8740, DiffTime : 34ms
+2021-06-15 09:05:01,235,751
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.088001] </font>
+
+
+618
+00:00:10,325 --> 00:00:10,325
+
+
+619
+00:00:10,325 --> 00:00:10,358
+<font size="36">FrameCnt : 8741, DiffTime : 33ms
+2021-06-15 09:05:01,269,114
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.087002] </font>
+
+
+620
+00:00:10,358 --> 00:00:10,358
+
+
+621
+00:00:10,358 --> 00:00:10,391
+<font size="36">FrameCnt : 8742, DiffTime : 33ms
+2021-06-15 09:05:01,302,476
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.087002] </font>
+
+
+622
+00:00:10,391 --> 00:00:10,391
+
+
+623
+00:00:10,391 --> 00:00:10,425
+<font size="36">FrameCnt : 8743, DiffTime : 34ms
+2021-06-15 09:05:01,335,849
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.087002] </font>
+
+
+624
+00:00:10,425 --> 00:00:10,425
+
+
+625
+00:00:10,425 --> 00:00:10,458
+<font size="36">FrameCnt : 8744, DiffTime : 33ms
+2021-06-15 09:05:01,369,208
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.087002] </font>
+
+
+626
+00:00:10,458 --> 00:00:10,458
+
+
+627
+00:00:10,458 --> 00:00:10,491
+<font size="36">FrameCnt : 8745, DiffTime : 33ms
+2021-06-15 09:05:01,402,592
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.087002] </font>
+
+
+628
+00:00:10,491 --> 00:00:10,491
+
+
+629
+00:00:10,491 --> 00:00:10,525
+<font size="36">FrameCnt : 8746, DiffTime : 34ms
+2021-06-15 09:05:01,435,938
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.087002] </font>
+
+
+630
+00:00:10,525 --> 00:00:10,525
+
+
+631
+00:00:10,525 --> 00:00:10,558
+<font size="36">FrameCnt : 8747, DiffTime : 33ms
+2021-06-15 09:05:01,469,304
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084999] </font>
+
+
+632
+00:00:10,558 --> 00:00:10,558
+
+
+633
+00:00:10,558 --> 00:00:10,592
+<font size="36">FrameCnt : 8748, DiffTime : 34ms
+2021-06-15 09:05:01,502,666
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084999] </font>
+
+
+634
+00:00:10,592 --> 00:00:10,592
+
+
+635
+00:00:10,592 --> 00:00:10,625
+<font size="36">FrameCnt : 8749, DiffTime : 33ms
+2021-06-15 09:05:01,536,032
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084999] </font>
+
+
+636
+00:00:10,625 --> 00:00:10,625
+
+
+637
+00:00:10,625 --> 00:00:10,658
+<font size="36">FrameCnt : 8750, DiffTime : 33ms
+2021-06-15 09:05:01,569,394
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084999] </font>
+
+
+638
+00:00:10,658 --> 00:00:10,658
+
+
+639
+00:00:10,658 --> 00:00:10,692
+<font size="36">FrameCnt : 8751, DiffTime : 34ms
+2021-06-15 09:05:01,602,759
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084999] </font>
+
+
+640
+00:00:10,692 --> 00:00:10,692
+
+
+641
+00:00:10,692 --> 00:00:10,725
+<font size="36">FrameCnt : 8752, DiffTime : 33ms
+2021-06-15 09:05:01,636,123
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.084999] </font>
+
+
+642
+00:00:10,725 --> 00:00:10,725
+
+
+643
+00:00:10,725 --> 00:00:10,758
+<font size="36">FrameCnt : 8753, DiffTime : 33ms
+2021-06-15 09:05:01,669,493
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.076000] </font>
+
+
+644
+00:00:10,758 --> 00:00:10,758
+
+
+645
+00:00:10,758 --> 00:00:10,792
+<font size="36">FrameCnt : 8754, DiffTime : 34ms
+2021-06-15 09:05:01,702,852
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.076000] </font>
+
+
+646
+00:00:10,792 --> 00:00:10,792
+
+
+647
+00:00:10,792 --> 00:00:10,825
+<font size="36">FrameCnt : 8755, DiffTime : 33ms
+2021-06-15 09:05:01,736,231
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.076000] </font>
+
+
+648
+00:00:10,825 --> 00:00:10,825
+
+
+649
+00:00:10,825 --> 00:00:10,858
+<font size="36">FrameCnt : 8756, DiffTime : 33ms
+2021-06-15 09:05:01,769,581
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.076000] </font>
+
+
+650
+00:00:10,858 --> 00:00:10,858
+
+
+651
+00:00:10,858 --> 00:00:10,892
+<font size="36">FrameCnt : 8757, DiffTime : 34ms
+2021-06-15 09:05:01,802,944
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.076000] </font>
+
+
+652
+00:00:10,892 --> 00:00:10,892
+
+
+653
+00:00:10,892 --> 00:00:10,925
+<font size="36">FrameCnt : 8758, DiffTime : 33ms
+2021-06-15 09:05:01,836,312
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.076000] </font>
+
+
+654
+00:00:10,925 --> 00:00:10,925
+
+
+655
+00:00:10,925 --> 00:00:10,959
+<font size="36">FrameCnt : 8759, DiffTime : 34ms
+2021-06-15 09:05:01,869,674
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.090000] </font>
+
+
+656
+00:00:10,959 --> 00:00:10,959
+
+
+657
+00:00:10,959 --> 00:00:10,992
+<font size="36">FrameCnt : 8760, DiffTime : 33ms
+2021-06-15 09:05:01,903,040
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.090000] </font>
+
+
+658
+00:00:10,992 --> 00:00:10,992
+
+
+659
+00:00:10,992 --> 00:00:11,025
+<font size="36">FrameCnt : 8761, DiffTime : 33ms
+2021-06-15 09:05:01,936,403
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.090000] </font>
+
+
+660
+00:00:11,025 --> 00:00:11,025
+
+
+661
+00:00:11,025 --> 00:00:11,059
+<font size="36">FrameCnt : 8762, DiffTime : 34ms
+2021-06-15 09:05:01,969,767
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.090000] </font>
+
+
+662
+00:00:11,059 --> 00:00:11,059
+
+
+663
+00:00:11,059 --> 00:00:11,092
+<font size="36">FrameCnt : 8763, DiffTime : 33ms
+2021-06-15 09:05:02,003,132
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.090000] </font>
+
+
+664
+00:00:11,092 --> 00:00:11,092
+
+
+665
+00:00:11,092 --> 00:00:11,125
+<font size="36">FrameCnt : 8764, DiffTime : 33ms
+2021-06-15 09:05:02,036,496
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.090000] </font>
+
+
+666
+00:00:11,125 --> 00:00:11,125
+
+
+667
+00:00:11,125 --> 00:00:11,159
+<font size="36">FrameCnt : 8765, DiffTime : 34ms
+2021-06-15 09:05:02,069,862
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.084999] </font>
+
+
+668
+00:00:11,159 --> 00:00:11,159
+
+
+669
+00:00:11,159 --> 00:00:11,192
+<font size="36">FrameCnt : 8766, DiffTime : 33ms
+2021-06-15 09:05:02,103,227
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.084999] </font>
+
+
+670
+00:00:11,192 --> 00:00:11,192
+
+
+671
+00:00:11,192 --> 00:00:11,225
+<font size="36">FrameCnt : 8767, DiffTime : 33ms
+2021-06-15 09:05:02,136,591
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.084999] </font>
+
+
+672
+00:00:11,225 --> 00:00:11,225
+
+
+673
+00:00:11,225 --> 00:00:11,259
+<font size="36">FrameCnt : 8768, DiffTime : 34ms
+2021-06-15 09:05:02,169,955
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.084999] </font>
+
+
+674
+00:00:11,259 --> 00:00:11,259
+
+
+675
+00:00:11,259 --> 00:00:11,292
+<font size="36">FrameCnt : 8769, DiffTime : 33ms
+2021-06-15 09:05:02,203,328
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.084999] </font>
+
+
+676
+00:00:11,292 --> 00:00:11,292
+
+
+677
+00:00:11,292 --> 00:00:11,326
+<font size="36">FrameCnt : 8770, DiffTime : 34ms
+2021-06-15 09:05:02,236,688
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.084999] </font>
+
+
+678
+00:00:11,326 --> 00:00:11,326
+
+
+679
+00:00:11,326 --> 00:00:11,359
+<font size="36">FrameCnt : 8771, DiffTime : 33ms
+2021-06-15 09:05:02,270,048
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.098999] </font>
+
+
+680
+00:00:11,359 --> 00:00:11,359
+
+
+681
+00:00:11,359 --> 00:00:11,392
+<font size="36">FrameCnt : 8772, DiffTime : 33ms
+2021-06-15 09:05:02,303,450
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.098999] </font>
+
+
+682
+00:00:11,392 --> 00:00:11,392
+
+
+683
+00:00:11,392 --> 00:00:11,426
+<font size="36">FrameCnt : 8773, DiffTime : 34ms
+2021-06-15 09:05:02,336,780
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.098999] </font>
+
+
+684
+00:00:11,426 --> 00:00:11,426
+
+
+685
+00:00:11,426 --> 00:00:11,459
+<font size="36">FrameCnt : 8774, DiffTime : 33ms
+2021-06-15 09:05:02,370,143
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.098999] </font>
+
+
+686
+00:00:11,459 --> 00:00:11,459
+
+
+687
+00:00:11,459 --> 00:00:11,492
+<font size="36">FrameCnt : 8775, DiffTime : 33ms
+2021-06-15 09:05:02,403,505
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.098999] </font>
+
+
+688
+00:00:11,492 --> 00:00:11,492
+
+
+689
+00:00:11,492 --> 00:00:11,526
+<font size="36">FrameCnt : 8776, DiffTime : 34ms
+2021-06-15 09:05:02,436,875
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.098999] </font>
+
+
+690
+00:00:11,526 --> 00:00:11,526
+
+
+691
+00:00:11,526 --> 00:00:11,559
+<font size="36">FrameCnt : 8777, DiffTime : 33ms
+2021-06-15 09:05:02,470,238
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.094002] </font>
+
+
+692
+00:00:11,559 --> 00:00:11,559
+
+
+693
+00:00:11,559 --> 00:00:11,592
+<font size="36">FrameCnt : 8778, DiffTime : 33ms
+2021-06-15 09:05:02,503,600
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.094002] </font>
+
+
+694
+00:00:11,592 --> 00:00:11,592
+
+
+695
+00:00:11,592 --> 00:00:11,626
+<font size="36">FrameCnt : 8779, DiffTime : 34ms
+2021-06-15 09:05:02,536,970
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.094002] </font>
+
+
+696
+00:00:11,626 --> 00:00:11,626
+
+
+697
+00:00:11,626 --> 00:00:11,659
+<font size="36">FrameCnt : 8780, DiffTime : 33ms
+2021-06-15 09:05:02,570,334
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.094002] </font>
+
+
+698
+00:00:11,659 --> 00:00:11,659
+
+
+699
+00:00:11,659 --> 00:00:11,693
+<font size="36">FrameCnt : 8781, DiffTime : 34ms
+2021-06-15 09:05:02,603,694
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.094002] </font>
+
+
+700
+00:00:11,693 --> 00:00:11,693
+
+
+701
+00:00:11,693 --> 00:00:11,726
+<font size="36">FrameCnt : 8782, DiffTime : 33ms
+2021-06-15 09:05:02,637,059
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.094002] </font>
+
+
+702
+00:00:11,726 --> 00:00:11,726
+
+
+703
+00:00:11,726 --> 00:00:11,759
+<font size="36">FrameCnt : 8783, DiffTime : 33ms
+2021-06-15 09:05:02,670,443
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.104000] </font>
+
+
+704
+00:00:11,759 --> 00:00:11,759
+
+
+705
+00:00:11,759 --> 00:00:11,793
+<font size="36">FrameCnt : 8784, DiffTime : 34ms
+2021-06-15 09:05:02,703,790
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.104000] </font>
+
+
+706
+00:00:11,793 --> 00:00:11,793
+
+
+707
+00:00:11,793 --> 00:00:11,826
+<font size="36">FrameCnt : 8785, DiffTime : 33ms
+2021-06-15 09:05:02,737,156
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553424] [altitude: 55.104000] </font>
+
+
+708
+00:00:11,826 --> 00:00:11,826
+
+
+709
+00:00:11,826 --> 00:00:11,859
+<font size="36">FrameCnt : 8786, DiffTime : 33ms
+2021-06-15 09:05:02,770,517
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.104000] </font>
+
+
+710
+00:00:11,859 --> 00:00:11,859
+
+
+711
+00:00:11,859 --> 00:00:11,893
+<font size="36">FrameCnt : 8787, DiffTime : 34ms
+2021-06-15 09:05:02,803,886
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.104000] </font>
+
+
+712
+00:00:11,893 --> 00:00:11,893
+
+
+713
+00:00:11,893 --> 00:00:11,926
+<font size="36">FrameCnt : 8788, DiffTime : 33ms
+2021-06-15 09:05:02,837,248
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.104000] </font>
+
+
+714
+00:00:11,926 --> 00:00:11,926
+
+
+715
+00:00:11,926 --> 00:00:11,959
+<font size="36">FrameCnt : 8789, DiffTime : 33ms
+2021-06-15 09:05:02,870,611
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.116001] </font>
+
+
+716
+00:00:11,959 --> 00:00:11,959
+
+
+717
+00:00:11,959 --> 00:00:11,993
+<font size="36">FrameCnt : 8790, DiffTime : 34ms
+2021-06-15 09:05:02,903,977
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.116001] </font>
+
+
+718
+00:00:11,993 --> 00:00:11,993
+
+
+719
+00:00:11,993 --> 00:00:12,026
+<font size="36">FrameCnt : 8791, DiffTime : 33ms
+2021-06-15 09:05:02,937,340
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.116001] </font>
+
+
+720
+00:00:12,026 --> 00:00:12,026
+
+
+721
+00:00:12,026 --> 00:00:12,060
+<font size="36">FrameCnt : 8792, DiffTime : 34ms
+2021-06-15 09:05:02,970,706
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.116001] </font>
+
+
+722
+00:00:12,060 --> 00:00:12,060
+
+
+723
+00:00:12,060 --> 00:00:12,093
+<font size="36">FrameCnt : 8793, DiffTime : 33ms
+2021-06-15 09:05:03,004,072
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.116001] </font>
+
+
+724
+00:00:12,093 --> 00:00:12,093
+
+
+725
+00:00:12,093 --> 00:00:12,126
+<font size="36">FrameCnt : 8794, DiffTime : 33ms
+2021-06-15 09:05:03,037,455
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.116001] </font>
+
+
+726
+00:00:12,126 --> 00:00:12,126
+
+
+727
+00:00:12,126 --> 00:00:12,160
+<font size="36">FrameCnt : 8795, DiffTime : 34ms
+2021-06-15 09:05:03,070,800
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.119999] </font>
+
+
+728
+00:00:12,160 --> 00:00:12,160
+
+
+729
+00:00:12,160 --> 00:00:12,193
+<font size="36">FrameCnt : 8796, DiffTime : 33ms
+2021-06-15 09:05:03,104,167
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.119999] </font>
+
+
+730
+00:00:12,193 --> 00:00:12,193
+
+
+731
+00:00:12,193 --> 00:00:12,226
+<font size="36">FrameCnt : 8797, DiffTime : 33ms
+2021-06-15 09:05:03,137,527
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.119999] </font>
+
+
+732
+00:00:12,226 --> 00:00:12,226
+
+
+733
+00:00:12,226 --> 00:00:12,260
+<font size="36">FrameCnt : 8798, DiffTime : 34ms
+2021-06-15 09:05:03,170,892
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.119999] </font>
+
+
+734
+00:00:12,260 --> 00:00:12,260
+
+
+735
+00:00:12,260 --> 00:00:12,293
+<font size="36">FrameCnt : 8799, DiffTime : 33ms
+2021-06-15 09:05:03,204,260
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.119999] </font>
+
+
+736
+00:00:12,293 --> 00:00:12,293
+
+
+737
+00:00:12,293 --> 00:00:12,326
+<font size="36">FrameCnt : 8800, DiffTime : 33ms
+2021-06-15 09:05:03,237,620
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.119999] </font>
+
+
+738
+00:00:12,326 --> 00:00:12,326
+
+
+739
+00:00:12,326 --> 00:00:12,360
+<font size="36">FrameCnt : 8801, DiffTime : 34ms
+2021-06-15 09:05:03,270,987
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.123001] </font>
+
+
+740
+00:00:12,360 --> 00:00:12,360
+
+
+741
+00:00:12,360 --> 00:00:12,393
+<font size="36">FrameCnt : 8802, DiffTime : 33ms
+2021-06-15 09:05:03,304,350
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.123001] </font>
+
+
+742
+00:00:12,393 --> 00:00:12,393
+
+
+743
+00:00:12,393 --> 00:00:12,427
+<font size="36">FrameCnt : 8803, DiffTime : 34ms
+2021-06-15 09:05:03,337,713
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.123001] </font>
+
+
+744
+00:00:12,427 --> 00:00:12,427
+
+
+745
+00:00:12,427 --> 00:00:12,460
+<font size="36">FrameCnt : 8804, DiffTime : 33ms
+2021-06-15 09:05:03,371,081
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.123001] </font>
+
+
+746
+00:00:12,460 --> 00:00:12,460
+
+
+747
+00:00:12,460 --> 00:00:12,493
+<font size="36">FrameCnt : 8805, DiffTime : 33ms
+2021-06-15 09:05:03,404,456
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.123001] </font>
+
+
+748
+00:00:12,493 --> 00:00:12,493
+
+
+749
+00:00:12,493 --> 00:00:12,527
+<font size="36">FrameCnt : 8806, DiffTime : 34ms
+2021-06-15 09:05:03,437,807
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.123001] </font>
+
+
+750
+00:00:12,527 --> 00:00:12,527
+
+
+751
+00:00:12,527 --> 00:00:12,560
+<font size="36">FrameCnt : 8807, DiffTime : 33ms
+2021-06-15 09:05:03,471,174
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.126999] </font>
+
+
+752
+00:00:12,560 --> 00:00:12,560
+
+
+753
+00:00:12,560 --> 00:00:12,593
+<font size="36">FrameCnt : 8808, DiffTime : 33ms
+2021-06-15 09:05:03,504,545
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.126999] </font>
+
+
+754
+00:00:12,593 --> 00:00:12,593
+
+
+755
+00:00:12,593 --> 00:00:12,627
+<font size="36">FrameCnt : 8809, DiffTime : 34ms
+2021-06-15 09:05:03,537,902
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.126999] </font>
+
+
+756
+00:00:12,627 --> 00:00:12,627
+
+
+757
+00:00:12,627 --> 00:00:12,660
+<font size="36">FrameCnt : 8810, DiffTime : 33ms
+2021-06-15 09:05:03,571,267
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.126999] </font>
+
+
+758
+00:00:12,660 --> 00:00:12,660
+
+
+759
+00:00:12,660 --> 00:00:12,693
+<font size="36">FrameCnt : 8811, DiffTime : 33ms
+2021-06-15 09:05:03,604,631
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.126999] </font>
+
+
+760
+00:00:12,693 --> 00:00:12,693
+
+
+761
+00:00:12,693 --> 00:00:12,727
+<font size="36">FrameCnt : 8812, DiffTime : 34ms
+2021-06-15 09:05:03,637,995
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.126999] </font>
+
+
+762
+00:00:12,727 --> 00:00:12,727
+
+
+763
+00:00:12,727 --> 00:00:12,760
+<font size="36">FrameCnt : 8813, DiffTime : 33ms
+2021-06-15 09:05:03,671,360
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.111000] </font>
+
+
+764
+00:00:12,760 --> 00:00:12,760
+
+
+765
+00:00:12,760 --> 00:00:12,794
+<font size="36">FrameCnt : 8814, DiffTime : 34ms
+2021-06-15 09:05:03,704,727
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.111000] </font>
+
+
+766
+00:00:12,794 --> 00:00:12,794
+
+
+767
+00:00:12,794 --> 00:00:12,827
+<font size="36">FrameCnt : 8815, DiffTime : 33ms
+2021-06-15 09:05:03,738,094
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.111000] </font>
+
+
+768
+00:00:12,827 --> 00:00:12,827
+
+
+769
+00:00:12,827 --> 00:00:12,860
+<font size="36">FrameCnt : 8816, DiffTime : 33ms
+2021-06-15 09:05:03,771,452
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.111000] </font>
+
+
+770
+00:00:12,860 --> 00:00:12,860
+
+
+771
+00:00:12,860 --> 00:00:12,894
+<font size="36">FrameCnt : 8817, DiffTime : 34ms
+2021-06-15 09:05:03,804,818
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.111000] </font>
+
+
+772
+00:00:12,894 --> 00:00:12,894
+
+
+773
+00:00:12,894 --> 00:00:12,927
+<font size="36">FrameCnt : 8818, DiffTime : 33ms
+2021-06-15 09:05:03,838,182
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.111000] </font>
+
+
+774
+00:00:12,927 --> 00:00:12,927
+
+
+775
+00:00:12,927 --> 00:00:12,960
+<font size="36">FrameCnt : 8819, DiffTime : 33ms
+2021-06-15 09:05:03,871,546
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.106998] </font>
+
+
+776
+00:00:12,960 --> 00:00:12,960
+
+
+777
+00:00:12,960 --> 00:00:12,994
+<font size="36">FrameCnt : 8820, DiffTime : 34ms
+2021-06-15 09:05:03,904,911
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.106998] </font>
+
+
+778
+00:00:12,994 --> 00:00:12,994
+
+
+779
+00:00:12,994 --> 00:00:13,027
+<font size="36">FrameCnt : 8821, DiffTime : 33ms
+2021-06-15 09:05:03,938,277
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553423] [altitude: 55.106998] </font>
+
+
+780
+00:00:13,027 --> 00:00:13,027
+
+
+781
+00:00:13,027 --> 00:00:13,060
+<font size="36">FrameCnt : 8822, DiffTime : 33ms
+2021-06-15 09:05:03,971,641
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.106998] </font>
+
+
+782
+00:00:13,060 --> 00:00:13,060
+
+
+783
+00:00:13,060 --> 00:00:13,094
+<font size="36">FrameCnt : 8823, DiffTime : 34ms
+2021-06-15 09:05:04,005,006
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.106998] </font>
+
+
+784
+00:00:13,094 --> 00:00:13,094
+
+
+785
+00:00:13,094 --> 00:00:13,127
+<font size="36">FrameCnt : 8824, DiffTime : 33ms
+2021-06-15 09:05:04,038,369
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.106998] </font>
+
+
+786
+00:00:13,127 --> 00:00:13,127
+
+
+787
+00:00:13,127 --> 00:00:13,161
+<font size="36">FrameCnt : 8825, DiffTime : 34ms
+2021-06-15 09:05:04,071,735
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.089001] </font>
+
+
+788
+00:00:13,161 --> 00:00:13,161
+
+
+789
+00:00:13,161 --> 00:00:13,194
+<font size="36">FrameCnt : 8826, DiffTime : 33ms
+2021-06-15 09:05:04,105,100
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.089001] </font>
+
+
+790
+00:00:13,194 --> 00:00:13,194
+
+
+791
+00:00:13,194 --> 00:00:13,227
+<font size="36">FrameCnt : 8827, DiffTime : 33ms
+2021-06-15 09:05:04,138,462
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.089001] </font>
+
+
+792
+00:00:13,227 --> 00:00:13,227
+
+
+793
+00:00:13,227 --> 00:00:13,261
+<font size="36">FrameCnt : 8828, DiffTime : 34ms
+2021-06-15 09:05:04,171,830
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.089001] </font>
+
+
+794
+00:00:13,261 --> 00:00:13,261
+
+
+795
+00:00:13,261 --> 00:00:13,294
+<font size="36">FrameCnt : 8829, DiffTime : 33ms
+2021-06-15 09:05:04,205,194
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.089001] </font>
+
+
+796
+00:00:13,294 --> 00:00:13,294
+
+
+797
+00:00:13,294 --> 00:00:13,327
+<font size="36">FrameCnt : 8830, DiffTime : 33ms
+2021-06-15 09:05:04,238,556
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.089001] </font>
+
+
+798
+00:00:13,327 --> 00:00:13,327
+
+
+799
+00:00:13,327 --> 00:00:13,361
+<font size="36">FrameCnt : 8831, DiffTime : 34ms
+2021-06-15 09:05:04,271,924
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+800
+00:00:13,361 --> 00:00:13,361
+
+
+801
+00:00:13,361 --> 00:00:13,394
+<font size="36">FrameCnt : 8832, DiffTime : 33ms
+2021-06-15 09:05:04,305,288
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+802
+00:00:13,394 --> 00:00:13,394
+
+
+803
+00:00:13,394 --> 00:00:13,427
+<font size="36">FrameCnt : 8833, DiffTime : 33ms
+2021-06-15 09:05:04,338,652
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+804
+00:00:13,427 --> 00:00:13,427
+
+
+805
+00:00:13,427 --> 00:00:13,461
+<font size="36">FrameCnt : 8834, DiffTime : 34ms
+2021-06-15 09:05:04,372,016
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+806
+00:00:13,461 --> 00:00:13,461
+
+
+807
+00:00:13,461 --> 00:00:13,494
+<font size="36">FrameCnt : 8835, DiffTime : 33ms
+2021-06-15 09:05:04,405,380
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+808
+00:00:13,494 --> 00:00:13,494
+
+
+809
+00:00:13,494 --> 00:00:13,528
+<font size="36">FrameCnt : 8836, DiffTime : 34ms
+2021-06-15 09:05:04,438,744
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+810
+00:00:13,528 --> 00:00:13,528
+
+
+811
+00:00:13,528 --> 00:00:13,561
+<font size="36">FrameCnt : 8837, DiffTime : 33ms
+2021-06-15 09:05:04,472,110
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+812
+00:00:13,561 --> 00:00:13,561
+
+
+813
+00:00:13,561 --> 00:00:13,594
+<font size="36">FrameCnt : 8838, DiffTime : 33ms
+2021-06-15 09:05:04,505,472
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+814
+00:00:13,594 --> 00:00:13,594
+
+
+815
+00:00:13,594 --> 00:00:13,628
+<font size="36">FrameCnt : 8839, DiffTime : 34ms
+2021-06-15 09:05:04,538,838
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+816
+00:00:13,628 --> 00:00:13,628
+
+
+817
+00:00:13,628 --> 00:00:13,661
+<font size="36">FrameCnt : 8840, DiffTime : 33ms
+2021-06-15 09:05:04,572,204
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+818
+00:00:13,661 --> 00:00:13,661
+
+
+819
+00:00:13,661 --> 00:00:13,694
+<font size="36">FrameCnt : 8841, DiffTime : 33ms
+2021-06-15 09:05:04,605,565
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+820
+00:00:13,694 --> 00:00:13,694
+
+
+821
+00:00:13,694 --> 00:00:13,728
+<font size="36">FrameCnt : 8842, DiffTime : 34ms
+2021-06-15 09:05:04,638,931
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+822
+00:00:13,728 --> 00:00:13,728
+
+
+823
+00:00:13,728 --> 00:00:13,761
+<font size="36">FrameCnt : 8843, DiffTime : 33ms
+2021-06-15 09:05:04,672,295
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+824
+00:00:13,761 --> 00:00:13,761
+
+
+825
+00:00:13,761 --> 00:00:13,794
+<font size="36">FrameCnt : 8844, DiffTime : 33ms
+2021-06-15 09:05:04,705,660
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+826
+00:00:13,794 --> 00:00:13,794
+
+
+827
+00:00:13,794 --> 00:00:13,828
+<font size="36">FrameCnt : 8845, DiffTime : 34ms
+2021-06-15 09:05:04,739,025
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.092999] </font>
+
+
+828
+00:00:13,828 --> 00:00:13,828
+
+
+829
+00:00:13,828 --> 00:00:13,861
+<font size="36">FrameCnt : 8846, DiffTime : 33ms
+2021-06-15 09:05:04,772,407
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.096001] </font>
+
+
+830
+00:00:13,861 --> 00:00:13,861
+
+
+831
+00:00:13,861 --> 00:00:13,895
+<font size="36">FrameCnt : 8847, DiffTime : 34ms
+2021-06-15 09:05:04,805,755
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.096001] </font>
+
+
+832
+00:00:13,895 --> 00:00:13,895
+
+
+833
+00:00:13,895 --> 00:00:13,928
+<font size="36">FrameCnt : 8848, DiffTime : 33ms
+2021-06-15 09:05:04,839,119
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.096001] </font>
+
+
+834
+00:00:13,928 --> 00:00:13,928
+
+
+835
+00:00:13,928 --> 00:00:13,961
+<font size="36">FrameCnt : 8849, DiffTime : 33ms
+2021-06-15 09:05:04,872,481
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+836
+00:00:13,961 --> 00:00:13,961
+
+
+837
+00:00:13,961 --> 00:00:13,995
+<font size="36">FrameCnt : 8850, DiffTime : 34ms
+2021-06-15 09:05:04,905,848
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+838
+00:00:13,995 --> 00:00:13,995
+
+
+839
+00:00:13,995 --> 00:00:14,028
+<font size="36">FrameCnt : 8851, DiffTime : 33ms
+2021-06-15 09:05:04,939,211
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+840
+00:00:14,028 --> 00:00:14,028
+
+
+841
+00:00:14,028 --> 00:00:14,061
+<font size="36">FrameCnt : 8852, DiffTime : 33ms
+2021-06-15 09:05:04,972,575
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+842
+00:00:14,061 --> 00:00:14,061
+
+
+843
+00:00:14,061 --> 00:00:14,095
+<font size="36">FrameCnt : 8853, DiffTime : 34ms
+2021-06-15 09:05:05,005,945
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+844
+00:00:14,095 --> 00:00:14,095
+
+
+845
+00:00:14,095 --> 00:00:14,128
+<font size="36">FrameCnt : 8854, DiffTime : 33ms
+2021-06-15 09:05:05,039,306
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+846
+00:00:14,128 --> 00:00:14,128
+
+
+847
+00:00:14,128 --> 00:00:14,162
+<font size="36">FrameCnt : 8855, DiffTime : 34ms
+2021-06-15 09:05:05,072,671
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.084999] </font>
+
+
+848
+00:00:14,162 --> 00:00:14,162
+
+
+849
+00:00:14,162 --> 00:00:14,195
+<font size="36">FrameCnt : 8856, DiffTime : 33ms
+2021-06-15 09:05:05,106,048
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.084999] </font>
+
+
+850
+00:00:14,195 --> 00:00:14,195
+
+
+851
+00:00:14,195 --> 00:00:14,228
+<font size="36">FrameCnt : 8857, DiffTime : 33ms
+2021-06-15 09:05:05,139,400
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.084999] </font>
+
+
+852
+00:00:14,228 --> 00:00:14,228
+
+
+853
+00:00:14,228 --> 00:00:14,262
+<font size="36">FrameCnt : 8858, DiffTime : 34ms
+2021-06-15 09:05:05,172,765
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.084999] </font>
+
+
+854
+00:00:14,262 --> 00:00:14,262
+
+
+855
+00:00:14,262 --> 00:00:14,295
+<font size="36">FrameCnt : 8859, DiffTime : 33ms
+2021-06-15 09:05:05,206,128
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.084999] </font>
+
+
+856
+00:00:14,295 --> 00:00:14,295
+
+
+857
+00:00:14,295 --> 00:00:14,328
+<font size="36">FrameCnt : 8860, DiffTime : 33ms
+2021-06-15 09:05:05,239,495
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.084999] </font>
+
+
+858
+00:00:14,328 --> 00:00:14,328
+
+
+859
+00:00:14,328 --> 00:00:14,362
+<font size="36">FrameCnt : 8861, DiffTime : 34ms
+2021-06-15 09:05:05,272,858
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.098000] </font>
+
+
+860
+00:00:14,362 --> 00:00:14,362
+
+
+861
+00:00:14,362 --> 00:00:14,395
+<font size="36">FrameCnt : 8862, DiffTime : 33ms
+2021-06-15 09:05:05,306,263
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.098000] </font>
+
+
+862
+00:00:14,395 --> 00:00:14,395
+
+
+863
+00:00:14,395 --> 00:00:14,428
+<font size="36">FrameCnt : 8863, DiffTime : 33ms
+2021-06-15 09:05:05,339,586
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.098000] </font>
+
+
+864
+00:00:14,428 --> 00:00:14,428
+
+
+865
+00:00:14,428 --> 00:00:14,462
+<font size="36">FrameCnt : 8864, DiffTime : 34ms
+2021-06-15 09:05:05,372,953
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.098000] </font>
+
+
+866
+00:00:14,462 --> 00:00:14,462
+
+
+867
+00:00:14,462 --> 00:00:14,495
+<font size="36">FrameCnt : 8865, DiffTime : 33ms
+2021-06-15 09:05:05,406,318
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.098000] </font>
+
+
+868
+00:00:14,495 --> 00:00:14,495
+
+
+869
+00:00:14,495 --> 00:00:14,529
+<font size="36">FrameCnt : 8866, DiffTime : 34ms
+2021-06-15 09:05:05,439,681
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.098000] </font>
+
+
+870
+00:00:14,529 --> 00:00:14,529
+
+
+871
+00:00:14,529 --> 00:00:14,562
+<font size="36">FrameCnt : 8867, DiffTime : 33ms
+2021-06-15 09:05:05,473,046
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.105999] </font>
+
+
+872
+00:00:14,562 --> 00:00:14,562
+
+
+873
+00:00:14,562 --> 00:00:14,595
+<font size="36">FrameCnt : 8868, DiffTime : 33ms
+2021-06-15 09:05:05,506,443
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.105999] </font>
+
+
+874
+00:00:14,595 --> 00:00:14,595
+
+
+875
+00:00:14,595 --> 00:00:14,629
+<font size="36">FrameCnt : 8869, DiffTime : 34ms
+2021-06-15 09:05:05,539,776
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.105999] </font>
+
+
+876
+00:00:14,629 --> 00:00:14,629
+
+
+877
+00:00:14,629 --> 00:00:14,662
+<font size="36">FrameCnt : 8870, DiffTime : 33ms
+2021-06-15 09:05:05,573,140
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.105999] </font>
+
+
+878
+00:00:14,662 --> 00:00:14,662
+
+
+879
+00:00:14,662 --> 00:00:14,695
+<font size="36">FrameCnt : 8871, DiffTime : 33ms
+2021-06-15 09:05:05,606,502
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.105999] </font>
+
+
+880
+00:00:14,695 --> 00:00:14,695
+
+
+881
+00:00:14,695 --> 00:00:14,729
+<font size="36">FrameCnt : 8872, DiffTime : 34ms
+2021-06-15 09:05:05,639,869
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.105999] </font>
+
+
+882
+00:00:14,729 --> 00:00:14,729
+
+
+883
+00:00:14,729 --> 00:00:14,762
+<font size="36">FrameCnt : 8873, DiffTime : 33ms
+2021-06-15 09:05:05,673,234
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+884
+00:00:14,762 --> 00:00:14,762
+
+
+885
+00:00:14,762 --> 00:00:14,795
+<font size="36">FrameCnt : 8874, DiffTime : 33ms
+2021-06-15 09:05:05,706,598
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+886
+00:00:14,795 --> 00:00:14,795
+
+
+887
+00:00:14,795 --> 00:00:14,829
+<font size="36">FrameCnt : 8875, DiffTime : 34ms
+2021-06-15 09:05:05,739,963
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+888
+00:00:14,829 --> 00:00:14,829
+
+
+889
+00:00:14,829 --> 00:00:14,862
+<font size="36">FrameCnt : 8876, DiffTime : 33ms
+2021-06-15 09:05:05,773,329
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+890
+00:00:14,862 --> 00:00:14,862
+
+
+891
+00:00:14,862 --> 00:00:14,896
+<font size="36">FrameCnt : 8877, DiffTime : 34ms
+2021-06-15 09:05:05,806,691
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+892
+00:00:14,896 --> 00:00:14,896
+
+
+893
+00:00:14,896 --> 00:00:14,929
+<font size="36">FrameCnt : 8878, DiffTime : 33ms
+2021-06-15 09:05:05,840,054
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.095001] </font>
+
+
+894
+00:00:14,929 --> 00:00:14,929
+
+
+895
+00:00:14,929 --> 00:00:14,962
+<font size="36">FrameCnt : 8879, DiffTime : 33ms
+2021-06-15 09:05:05,873,442
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+896
+00:00:14,962 --> 00:00:14,962
+
+
+897
+00:00:14,962 --> 00:00:14,996
+<font size="36">FrameCnt : 8880, DiffTime : 34ms
+2021-06-15 09:05:05,906,784
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+898
+00:00:14,996 --> 00:00:14,996
+
+
+899
+00:00:14,996 --> 00:00:15,029
+<font size="36">FrameCnt : 8881, DiffTime : 33ms
+2021-06-15 09:05:05,940,150
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+900
+00:00:15,029 --> 00:00:15,029
+
+
+901
+00:00:15,029 --> 00:00:15,062
+<font size="36">FrameCnt : 8882, DiffTime : 33ms
+2021-06-15 09:05:05,973,512
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+902
+00:00:15,062 --> 00:00:15,062
+
+
+903
+00:00:15,062 --> 00:00:15,096
+<font size="36">FrameCnt : 8883, DiffTime : 34ms
+2021-06-15 09:05:06,006,878
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+904
+00:00:15,096 --> 00:00:15,096
+
+
+905
+00:00:15,096 --> 00:00:15,129
+<font size="36">FrameCnt : 8884, DiffTime : 33ms
+2021-06-15 09:05:06,040,247
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.091999] </font>
+
+
+906
+00:00:15,129 --> 00:00:15,129
+
+
+907
+00:00:15,129 --> 00:00:15,162
+<font size="36">FrameCnt : 8885, DiffTime : 33ms
+2021-06-15 09:05:06,073,607
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.111000] </font>
+
+
+908
+00:00:15,162 --> 00:00:15,162
+
+
+909
+00:00:15,162 --> 00:00:15,196
+<font size="36">FrameCnt : 8886, DiffTime : 34ms
+2021-06-15 09:05:06,106,972
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.111000] </font>
+
+
+910
+00:00:15,196 --> 00:00:15,196
+
+
+911
+00:00:15,196 --> 00:00:15,229
+<font size="36">FrameCnt : 8887, DiffTime : 33ms
+2021-06-15 09:05:06,140,340
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553422] [altitude: 55.111000] </font>
+
+
+912
+00:00:15,229 --> 00:00:15,229
+
+
+913
+00:00:15,229 --> 00:00:15,263
+<font size="36">FrameCnt : 8888, DiffTime : 34ms
+2021-06-15 09:05:06,173,715
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553421] [altitude: 55.111000] </font>
+
+
+914
+00:00:15,263 --> 00:00:15,263
+
+
+915
+00:00:15,263 --> 00:00:15,296
+<font size="36">FrameCnt : 8889, DiffTime : 33ms
+2021-06-15 09:05:06,207,066
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553421] [altitude: 55.111000] </font>
+
+
+916
+00:00:15,296 --> 00:00:15,296
+
+
+917
+00:00:15,296 --> 00:00:15,329
+<font size="36">FrameCnt : 8890, DiffTime : 33ms
+2021-06-15 09:05:06,240,431
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408101] [longtitude : -119.553421] [altitude: 55.111000] </font>
+
+
+918
+00:00:15,329 --> 00:00:15,329
+
+
+919
+00:00:15,329 --> 00:00:15,363
+<font size="36">FrameCnt : 8891, DiffTime : 34ms
+2021-06-15 09:05:06,273,795
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.123001] </font>
+
+
+920
+00:00:15,363 --> 00:00:15,363
+
+
+921
+00:00:15,363 --> 00:00:15,396
+<font size="36">FrameCnt : 8892, DiffTime : 33ms
+2021-06-15 09:05:06,307,159
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.123001] </font>
+
+
+922
+00:00:15,396 --> 00:00:15,396
+
+
+923
+00:00:15,396 --> 00:00:15,429
+<font size="36">FrameCnt : 8893, DiffTime : 33ms
+2021-06-15 09:05:06,340,523
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.123001] </font>
+
+
+924
+00:00:15,429 --> 00:00:15,429
+
+
+925
+00:00:15,429 --> 00:00:15,463
+<font size="36">FrameCnt : 8894, DiffTime : 34ms
+2021-06-15 09:05:06,373,913
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.123001] </font>
+
+
+926
+00:00:15,463 --> 00:00:15,463
+
+
+927
+00:00:15,463 --> 00:00:15,496
+<font size="36">FrameCnt : 8895, DiffTime : 33ms
+2021-06-15 09:05:06,407,255
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.123001] </font>
+
+
+928
+00:00:15,496 --> 00:00:15,496
+
+
+929
+00:00:15,496 --> 00:00:15,529
+<font size="36">FrameCnt : 8896, DiffTime : 33ms
+2021-06-15 09:05:06,440,627
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.123001] </font>
+
+
+930
+00:00:15,529 --> 00:00:15,529
+
+
+931
+00:00:15,529 --> 00:00:15,563
+<font size="36">FrameCnt : 8897, DiffTime : 34ms
+2021-06-15 09:05:06,473,989
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.118000] </font>
+
+
+932
+00:00:15,563 --> 00:00:15,563
+
+
+933
+00:00:15,563 --> 00:00:15,596
+<font size="36">FrameCnt : 8898, DiffTime : 33ms
+2021-06-15 09:05:06,507,345
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.118000] </font>
+
+
+934
+00:00:15,596 --> 00:00:15,596
+
+
+935
+00:00:15,596 --> 00:00:15,630
+<font size="36">FrameCnt : 8899, DiffTime : 34ms
+2021-06-15 09:05:06,540,710
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.118000] </font>
+
+
+936
+00:00:15,630 --> 00:00:15,630
+
+
+937
+00:00:15,630 --> 00:00:15,663
+<font size="36">FrameCnt : 8900, DiffTime : 33ms
+2021-06-15 09:05:06,574,089
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.118000] </font>
+
+
+938
+00:00:15,663 --> 00:00:15,663
+
+
+939
+00:00:15,663 --> 00:00:15,696
+<font size="36">FrameCnt : 8901, DiffTime : 33ms
+2021-06-15 09:05:06,607,442
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.118000] </font>
+
+
+940
+00:00:15,696 --> 00:00:15,696
+
+
+941
+00:00:15,696 --> 00:00:15,730
+<font size="36">FrameCnt : 8902, DiffTime : 34ms
+2021-06-15 09:05:06,640,804
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553422] [altitude: 55.118000] </font>
+
+
+942
+00:00:15,730 --> 00:00:15,730
+
+
+943
+00:00:15,730 --> 00:00:15,763
+<font size="36">FrameCnt : 8903, DiffTime : 33ms
+2021-06-15 09:05:06,674,169
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.117001] </font>
+
+
+944
+00:00:15,763 --> 00:00:15,763
+
+
+945
+00:00:15,763 --> 00:00:15,796
+<font size="36">FrameCnt : 8904, DiffTime : 33ms
+2021-06-15 09:05:06,707,532
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.117001] </font>
+
+
+946
+00:00:15,796 --> 00:00:15,796
+
+
+947
+00:00:15,796 --> 00:00:15,830
+<font size="36">FrameCnt : 8905, DiffTime : 34ms
+2021-06-15 09:05:06,740,898
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.117001] </font>
+
+
+948
+00:00:15,830 --> 00:00:15,830
+
+
+949
+00:00:15,830 --> 00:00:15,863
+<font size="36">FrameCnt : 8906, DiffTime : 33ms
+2021-06-15 09:05:06,774,261
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.117001] </font>
+
+
+950
+00:00:15,863 --> 00:00:15,863
+
+
+951
+00:00:15,863 --> 00:00:15,896
+<font size="36">FrameCnt : 8907, DiffTime : 33ms
+2021-06-15 09:05:06,807,627
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.117001] </font>
+
+
+952
+00:00:15,896 --> 00:00:15,896
+
+
+953
+00:00:15,896 --> 00:00:15,930
+<font size="36">FrameCnt : 8908, DiffTime : 34ms
+2021-06-15 09:05:06,840,992
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.117001] </font>
+
+
+954
+00:00:15,930 --> 00:00:15,930
+
+
+955
+00:00:15,930 --> 00:00:15,963
+<font size="36">FrameCnt : 8909, DiffTime : 33ms
+2021-06-15 09:05:06,874,357
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.097000] </font>
+
+
+956
+00:00:15,963 --> 00:00:15,963
+
+
+957
+00:00:15,963 --> 00:00:15,997
+<font size="36">FrameCnt : 8910, DiffTime : 34ms
+2021-06-15 09:05:06,907,721
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.097000] </font>
+
+
+958
+00:00:15,997 --> 00:00:15,997
+
+
+959
+00:00:15,997 --> 00:00:16,030
+<font size="36">FrameCnt : 8911, DiffTime : 33ms
+2021-06-15 09:05:06,941,096
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.097000] </font>
+
+
+960
+00:00:16,030 --> 00:00:16,030
+
+
+961
+00:00:16,030 --> 00:00:16,063
+<font size="36">FrameCnt : 8912, DiffTime : 33ms
+2021-06-15 09:05:06,974,448
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.097000] </font>
+
+
+962
+00:00:16,063 --> 00:00:16,063
+
+
+963
+00:00:16,063 --> 00:00:16,097
+<font size="36">FrameCnt : 8913, DiffTime : 34ms
+2021-06-15 09:05:07,007,812
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.097000] </font>
+
+
+964
+00:00:16,097 --> 00:00:16,097
+
+
+965
+00:00:16,097 --> 00:00:16,130
+<font size="36">FrameCnt : 8914, DiffTime : 33ms
+2021-06-15 09:05:07,041,181
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.097000] </font>
+
+
+966
+00:00:16,130 --> 00:00:16,130
+
+
+967
+00:00:16,130 --> 00:00:16,163
+<font size="36">FrameCnt : 8915, DiffTime : 33ms
+2021-06-15 09:05:07,074,542
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.089001] </font>
+
+
+968
+00:00:16,163 --> 00:00:16,163
+
+
+969
+00:00:16,163 --> 00:00:16,197
+<font size="36">FrameCnt : 8916, DiffTime : 34ms
+2021-06-15 09:05:07,107,917
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.089001] </font>
+
+
+970
+00:00:16,197 --> 00:00:16,197
+
+
+971
+00:00:16,197 --> 00:00:16,230
+<font size="36">FrameCnt : 8917, DiffTime : 33ms
+2021-06-15 09:05:07,141,272
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.089001] </font>
+
+
+972
+00:00:16,230 --> 00:00:16,230
+
+
+973
+00:00:16,230 --> 00:00:16,263
+<font size="36">FrameCnt : 8918, DiffTime : 33ms
+2021-06-15 09:05:07,174,644
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.089001] </font>
+
+
+974
+00:00:16,263 --> 00:00:16,263
+
+
+975
+00:00:16,263 --> 00:00:16,297
+<font size="36">FrameCnt : 8919, DiffTime : 34ms
+2021-06-15 09:05:07,208,000
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.089001] </font>
+
+
+976
+00:00:16,297 --> 00:00:16,297
+
+
+977
+00:00:16,297 --> 00:00:16,330
+<font size="36">FrameCnt : 8920, DiffTime : 33ms
+2021-06-15 09:05:07,241,366
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.089001] </font>
+
+
+978
+00:00:16,330 --> 00:00:16,330
+
+
+979
+00:00:16,330 --> 00:00:16,364
+<font size="36">FrameCnt : 8921, DiffTime : 34ms
+2021-06-15 09:05:07,274,730
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.091000] </font>
+
+
+980
+00:00:16,364 --> 00:00:16,364
+
+
+981
+00:00:16,364 --> 00:00:16,397
+<font size="36">FrameCnt : 8922, DiffTime : 33ms
+2021-06-15 09:05:07,308,096
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.091000] </font>
+
+
+982
+00:00:16,397 --> 00:00:16,397
+
+
+983
+00:00:16,397 --> 00:00:16,430
+<font size="36">FrameCnt : 8923, DiffTime : 33ms
+2021-06-15 09:05:07,341,464
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.091000] </font>
+
+
+984
+00:00:16,430 --> 00:00:16,430
+
+
+985
+00:00:16,430 --> 00:00:16,464
+<font size="36">FrameCnt : 8924, DiffTime : 34ms
+2021-06-15 09:05:07,374,823
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.091000] </font>
+
+
+986
+00:00:16,464 --> 00:00:16,464
+
+
+987
+00:00:16,464 --> 00:00:16,497
+<font size="36">FrameCnt : 8925, DiffTime : 33ms
+2021-06-15 09:05:07,408,190
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.091000] </font>
+
+
+988
+00:00:16,497 --> 00:00:16,497
+
+
+989
+00:00:16,497 --> 00:00:16,530
+<font size="36">FrameCnt : 8926, DiffTime : 33ms
+2021-06-15 09:05:07,441,552
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.091000] </font>
+
+
+990
+00:00:16,530 --> 00:00:16,530
+
+
+991
+00:00:16,530 --> 00:00:16,564
+<font size="36">FrameCnt : 8927, DiffTime : 34ms
+2021-06-15 09:05:07,474,917
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+992
+00:00:16,564 --> 00:00:16,564
+
+
+993
+00:00:16,564 --> 00:00:16,597
+<font size="36">FrameCnt : 8928, DiffTime : 33ms
+2021-06-15 09:05:07,508,284
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+994
+00:00:16,597 --> 00:00:16,597
+
+
+995
+00:00:16,597 --> 00:00:16,630
+<font size="36">FrameCnt : 8929, DiffTime : 33ms
+2021-06-15 09:05:07,541,645
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+996
+00:00:16,630 --> 00:00:16,630
+
+
+997
+00:00:16,630 --> 00:00:16,664
+<font size="36">FrameCnt : 8930, DiffTime : 34ms
+2021-06-15 09:05:07,575,010
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+998
+00:00:16,664 --> 00:00:16,664
+
+
+999
+00:00:16,664 --> 00:00:16,697
+<font size="36">FrameCnt : 8931, DiffTime : 33ms
+2021-06-15 09:05:07,608,375
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+1000
+00:00:16,697 --> 00:00:16,697
+
+
+1001
+00:00:16,697 --> 00:00:16,731
+<font size="36">FrameCnt : 8932, DiffTime : 34ms
+2021-06-15 09:05:07,641,740
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+1002
+00:00:16,731 --> 00:00:16,731
+
+
+1003
+00:00:16,731 --> 00:00:16,764
+<font size="36">FrameCnt : 8933, DiffTime : 33ms
+2021-06-15 09:05:07,675,104
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+1004
+00:00:16,764 --> 00:00:16,764
+
+
+1005
+00:00:16,764 --> 00:00:16,797
+<font size="36">FrameCnt : 8934, DiffTime : 33ms
+2021-06-15 09:05:07,708,468
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+1006
+00:00:16,797 --> 00:00:16,797
+
+
+1007
+00:00:16,797 --> 00:00:16,831
+<font size="36">FrameCnt : 8935, DiffTime : 34ms
+2021-06-15 09:05:07,741,837
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+1008
+00:00:16,831 --> 00:00:16,831
+
+
+1009
+00:00:16,831 --> 00:00:16,864
+<font size="36">FrameCnt : 8936, DiffTime : 33ms
+2021-06-15 09:05:07,775,211
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+1010
+00:00:16,864 --> 00:00:16,864
+
+
+1011
+00:00:16,864 --> 00:00:16,897
+<font size="36">FrameCnt : 8937, DiffTime : 33ms
+2021-06-15 09:05:07,808,564
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+1012
+00:00:16,897 --> 00:00:16,897
+
+
+1013
+00:00:16,897 --> 00:00:16,931
+<font size="36">FrameCnt : 8938, DiffTime : 34ms
+2021-06-15 09:05:07,841,926
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.061001] </font>
+
+
+1014
+00:00:16,931 --> 00:00:16,931
+
+
+1015
+00:00:16,931 --> 00:00:16,964
+<font size="36">FrameCnt : 8939, DiffTime : 33ms
+2021-06-15 09:05:07,875,292
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.044998] </font>
+
+
+1016
+00:00:16,964 --> 00:00:16,964
+
+
+1017
+00:00:16,964 --> 00:00:16,997
+<font size="36">FrameCnt : 8940, DiffTime : 33ms
+2021-06-15 09:05:07,908,657
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.044998] </font>
+
+
+1018
+00:00:16,997 --> 00:00:16,997
+
+
+1019
+00:00:16,997 --> 00:00:17,031
+<font size="36">FrameCnt : 8941, DiffTime : 34ms
+2021-06-15 09:05:07,942,025
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.044998] </font>
+
+
+1020
+00:00:17,031 --> 00:00:17,031
+
+
+1021
+00:00:17,031 --> 00:00:17,064
+<font size="36">FrameCnt : 8942, DiffTime : 33ms
+2021-06-15 09:05:07,975,385
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.044998] </font>
+
+
+1022
+00:00:17,064 --> 00:00:17,064
+
+
+1023
+00:00:17,064 --> 00:00:17,098
+<font size="36">FrameCnt : 8943, DiffTime : 34ms
+2021-06-15 09:05:08,008,751
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.044998] </font>
+
+
+1024
+00:00:17,098 --> 00:00:17,098
+
+
+1025
+00:00:17,098 --> 00:00:17,131
+<font size="36">FrameCnt : 8944, DiffTime : 33ms
+2021-06-15 09:05:08,042,117
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.044998] </font>
+
+
+1026
+00:00:17,131 --> 00:00:17,131
+
+
+1027
+00:00:17,131 --> 00:00:17,164
+<font size="36">FrameCnt : 8945, DiffTime : 33ms
+2021-06-15 09:05:08,075,478
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.042999] </font>
+
+
+1028
+00:00:17,164 --> 00:00:17,164
+
+
+1029
+00:00:17,164 --> 00:00:17,198
+<font size="36">FrameCnt : 8946, DiffTime : 34ms
+2021-06-15 09:05:08,108,854
+[iso : 100] [shutter : 1/120.0] [fnum : 280] [ev : -0.3] [ct : 5502] [color_md : default] [focal_len : 280] [latitude : 34.408102] [longtitude : -119.553421] [altitude: 55.042999] </font>
+
+

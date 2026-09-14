@@ -1,0 +1,104 @@
+root: /Users/stephanienoe/Desktop/shrak
+mode: COPY
+manifest: 18 derived basenames
+
+=== ARCHIVES ===
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-001.zip
+      zip     2.0 GB   10 files     2.0 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-002.zip
+      zip     2.0 GB   16 files     2.0 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-003.zip
+      zip     1.8 GB    8 files     1.8 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-004.zip
+      zip     1.7 GB    6 files     1.7 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-005.zip
+      zip     2.0 GB    5 files     2.0 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-006.zip
+      zip     1.9 GB    4 files     1.9 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-007.zip
+      zip     1.9 GB    4 files     1.9 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-008.zip
+      zip     1.7 GB    3 files     1.7 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-009.zip
+      zip     1.4 GB    2 files     1.4 GB unpacked  [already extracted]
+  20220209_NewFootage_Dr.Soto-20260912T211014Z-1-010.zip
+      zip   649.6 MB    1 files   649.5 MB unpacked  [already extracted]
+
+=== SPACE ===
+  unique relative paths : 58
+  file instances        : 58
+  bytes in extracted/   : 17.0 GB
+  additional space req. : 17.0 GB  (extracted/ is kept)
+  peak on-disk total    : 34.0 GB + 17.0 GB of zips
+  free on this volume   : 251.6 GB
+
+=== CONSOLIDATING ===
+  [  1.3%] copy  231.8 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_HayleeErinShark1(1).mp4
+  [  4.3%] copy  520.9 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_HayleeErinShark2.mp4
+  [  7.3%] copy  517.8 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_HayleeErinShark3.mp4
+  [  9.0%] copy  300.3 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_HayleeErinShark4.mp4
+  [ 11.7%] copy  461.3 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkBetweenSurferSUP.mp4
+  [ 13.6%] copy  327.3 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkBetweenSurferSUP2.mp4
+  [ 15.5%] copy  336.1 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkBodyBoarder.mp4
+  [ 19.7%] copy  735.3 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkBodyboardersClose.mp4
+  [ 22.2%] copy  440.2 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkCloseToShoreSurfers.mp4
+  [ 23.0%] copy  139.6 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkCloseToShoreSurfers2.mp4
+  [ 24.4%] copy  243.8 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkCloseToShoreSurfers3.mp4
+  [ 25.8%] copy  243.8 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkCloseToShoreSurfersSUP_0315.MP4-.mp4
+  [ 29.0%] copy  550.5 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkSUP.mp4
+  [ 31.9%] copy  505.8 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkSUPClose (2).mp4
+  [ 33.3%] copy  243.8 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkSUPClose.mp4
+  [ 37.4%] copy  705.7 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkSurfersSUPClose.mp4
+  [ 39.9%] copy  449.4 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkUnderSurfer.mp4
+  [ 41.1%] copy  208.0 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210615_SharkVeryCloseSurfer.mp4
+  [ 44.5%] copy  589.3 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210617_SharkBehindSurfer.mp4
+  [ 46.1%] copy  279.5 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210617_SurferPaddlesTowardsShark.mp4
+  [ 50.5%] copy  765.3 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210617_SurferSurfsOverShark.mp4
+  [ 51.4%] copy  154.0 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210728-shark-swimmer (2).mp4
+  [ 53.1%] copy  303.4 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210728-shark-swimmer.mp4
+  [ 54.6%] copy  252.8 MB  originals/20220209_NewFootage_Dr.Soto/Copy of 20210909_SharkSUP.mp4
+  [ 59.5%] copy  848.9 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210812_JamesElizabethBrianWithShark.mp4
+  [ 62.4%] copy  509.0 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210812_JamesWithShark.mp4
+  [ 63.5%] copy  196.1 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210812_JamesWithShark2.mp4
+  [ 64.8%] copy  219.9 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210812_JamesWithShark3.mp4
+  [ 67.4%] copy  446.2 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210812_SharkOutsideLineUP.mp4
+  [ 69.3%] copy  333.0 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210910_SUPInteraction.mp4
+  [ 73.1%] copy  666.9 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210910_SharkInsideLineUp_GreatInteraction.mp4
+  [ 74.5%] copy  237.8 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210910_SharkSpeedingPastSurfers.mp4
+  [ 76.8%] copy  408.1 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210910_SharkSwimmerSurfer.mp4
+  [ 78.7%] copy  330.1 MB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210910_SurferTowardsShark.mp4
+  [ 84.8%] copy    1.0 GB  originals/20220209_NewFootage_Dr.Soto/Good Quality/Copy of 20210910_TwoSharksInsideLineUp.mp4
+  [ 85.3%] copy   94.5 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/Tracking_example_1.mp4
+  [ 86.1%] copy  127.5 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/Tracking_example_2_before_enhancement.mp4
+  [ 86.8%] copy  124.9 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/Tracking_example_2_enhanced.mp4
+  [ 86.8%] copy    7.1 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/Tracking_example_3.mp4
+  [ 87.4%] copy   94.5 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_1.mp4
+  [ 87.5%] copy   15.9 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_1_trimmed.mp4
+  [ 88.2%] copy  124.5 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_2.mp4
+  [ 88.2%] copy    6.9 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_3.mp4
+  [ 92.0%] copy  649.5 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_4.mp4
+  [ 92.0%] copy    5.0 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_6.json
+  [ 93.1%] copy  200.8 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_6.mp4
+  [ 96.3%] copy  553.7 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_8.mp4
+  [ 96.6%] copy   46.9 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1/test_new_8_trimmed.mp4
+  [ 96.6%] copy  208.5 KB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1_linear_interpolation/example_vid_1_trimmed_sample_data.json
+  [ 96.7%] copy   15.9 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1_linear_interpolation/example_vid_1_trimmed_tracking.mp4
+  [ 96.7%] copy  374.9 KB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1_linear_interpolation/example_vid_2_sample_data.json
+  [ 97.4%] copy  125.8 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1_linear_interpolation/example_vid_2_tracking.mp4
+  [ 97.4%] copy  300.7 KB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1_linear_interpolation/example_vid_3_sample_data.json
+  [ 97.4%] copy    7.4 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1_linear_interpolation/example_vid_3_tracking.mp4
+  [ 97.5%] copy   10.5 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1_linear_interpolation/example_vid_5_sample_data.json
+  [ 99.9%] copy  420.1 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/conf_0.1_linear_interpolation/example_vid_5_tracking.mp4
+  [100.0%] copy    7.0 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/multi_shark.mp4
+  [100.0%] copy    6.9 MB  derived/20220209_NewFootage_Dr.Soto/Tracking/single_shark.mp4
+
+=== SUMMARY ===
+  placed              : 58
+  exact duplicates    : 0
+  true collisions     : 0
+  already present     : 0
+  flagged for REVIEW  : 35
+  report              : audit/consolidate_report.md
+  collisions.csv      : audit/collisions.csv
+
+Source .zip archives untouched.

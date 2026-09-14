@@ -1,0 +1,23 @@
+# Videos that are DERIVED, not raw footage.
+# One basename per line. Case-insensitive. "#" starts a comment.
+# Anything listed here is routed to data/derived/ instead of data/originals/.
+# This file is the source of truth -- nothing is excluded by filename pattern.
+
+example_vid_1_trimmed_tracking.mp4
+example_vid_2_tracking.mp4
+example_vid_3_tracking.mp4
+example_vid_5_tracking.mp4
+multi_shark.mp4
+single_shark.mp4
+test_new_1.mp4
+test_new_1_trimmed.mp4
+test_new_2.mp4
+test_new_3.mp4
+test_new_4.mp4
+test_new_6.mp4
+test_new_8.mp4
+test_new_8_trimmed.mp4
+Tracking_example_1.mp4
+Tracking_example_2_before_enhancement.mp4
+Tracking_example_2_enhanced.mp4
+Tracking_example_3.mp4

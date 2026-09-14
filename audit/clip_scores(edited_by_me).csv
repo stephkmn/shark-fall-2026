@@ -1,0 +1,54 @@
+filename,water_clarity,glare,sea_state,n_sharks,n_watercraft,submersion_freq,shark_len_px,frame_width_px,drone_motion,notes,annotated
+Copy of 20210615_HayleeErinShark1(1).mp4,Good,Little,Calm,1,2,0,93.9,3840,Moderate,Drone moves to keep shark in frame,NO
+Copy of 20210615_HayleeErinShark2.mp4,Moderate,None,Moderate,1,2,0,109.6,3840,Moderate,Drone moves and rotates to keep shark in frame,NO
+Copy of 20210615_HayleeErinShark3.mp4,Good,Little,Moderate,2,2,0,134.4,3840,Moderate,Drone moves to focus on one shark. Second shark goes out of frame for some time.,NO
+Copy of 20210615_HayleeErinShark4.mp4,Good,Little,Moderate,1,1,0,156.6,3840,Little,Drone moves and rotates to keep shark in frame,NO
+Copy of 20210615_SharkBetweenSurferSUP.mp4,Poor,Little,Moderate,1,4,3,97.8,3840,Little,Drone moves a bit at the end,NO
+Copy of 20210615_SharkBetweenSurferSUP2.mp4,Poor,Moderate,Calm,1,4,4,115.8,3840,None,Shark was deeper under the surface and the water was kinda murky.,YES
+Copy of 20210615_SharkBodyBoarder.mp4,Moderate,Little,Calm,1,1,1,108.5,3840,None,,NO
+Copy of 20210615_SharkBodyboardersClose.mp4,Moderate,Moderate,Moderate,1,2,3,133.2,3840,None,Shark didn't appear on camera until around 0:07. Kept disappearing under the wave crests.,NO
+Copy of 20210615_SharkCloseToShoreSurfers.mp4,Good,Little,Moderate,1,10+,1,136.1,3840,Little,Little bit of drone rotation at the end.,NO
+Copy of 20210615_SharkCloseToShoreSurfers2.mp4,Good,None,Moderate,1,10+,1,86.8,3840,None,,NO
+Copy of 20210615_SharkCloseToShoreSurfers3.mp4,Moderate,None,Moderate,1,10+,1,101.7,3840,Moderate,Camera panned up and down to follow shark's movement,YES
+Copy of 20210615_SharkCloseToShoreSurfersSUP_0315.MP4-.mp4,Good,Moderate,Moderate,1,4,0,109.5,3840,None,,NO
+Copy of 20210615_SharkSUP.mp4,Good,Moderate,Calm,1,1,0,114,3840,Moderate,Drone moves and rotates to readjust frame to include shark,NO
+Copy of 20210615_SharkSUPClose (2).mp4,Good,Severe,Calm,3,1,1,117.5,3840,Little,One shark moved out of frame. Two of them disappeared in the glare.,YES
+Copy of 20210615_SharkSUPClose.mp4,Good,Little,Moderate,1,6,0,109.6,3840,None,,NO
+Copy of 20210615_SharkSurfersSUPClose.mp4,Good,Moderate,Moderate,1,5,0,87.7,3840,Moderate,Drone moves and rotates to keep shark in frame,NO
+Copy of 20210615_SharkUnderSurfer.mp4,Moderate,Moderate,Moderate,1,1,1,99.1,3840,Moderate,Drone moves and rotates to keep shark in frame,NO
+Copy of 20210615_SharkVeryCloseSurfer.mp4,Good,Little,Moderate,2,1,0,142.8,3840,None,Two sharks in the beginning but one moves out of frame,NO
+Copy of 20210617_SharkBehindSurfer.mp4,Good,Severe,Moderate,1,2,0,167.7,3840,Little,Drone moves to keep shark in frame,NO
+Copy of 20210617_SurferPaddlesTowardsShark.mp4,Good,Severe,Moderate,1,1,0,171.3,3840,Little,Drone rotates to keep shark in frame,NO
+Copy of 20210617_SurferSurfsOverShark.mp4,Good,Moderate,Moderate,1,2,2,132.8,3840,Moderate,Drone moves to keep shark in frame,NO
+Copy of 20210728-shark-swimmer (2).mp4,Good,Severe,Moderate,1,1,0,183.3,3840,Little,Drone moves to keep shark in frame,NO
+Copy of 20210728-shark-swimmer.mp4,Good,Severe,Moderate,1,1,1,101.6,3840,Little,Drone moves and rotates to keep shark in frame,YES
+Copy of 20210812_JamesElizabethBrianWithShark.mp4,Good,Little,Calm,1,3,0,218.7,3840,Moderate,Drone moves to keep shark in frame,NO
+Copy of 20210812_JamesWithShark.mp4,Good,Little,Calm,1,1,0,232.5,3840,Little,Drone moves to keep shark in frame,NO
+Copy of 20210812_JamesWithShark2.mp4,Good,Little,Calm,1,1,1,234.9,3840,Little,Submerged in the end,NO
+Copy of 20210812_JamesWithShark3.mp4,Good,Little,Calm,1,1,0,224.2,3840,Little,Shark appears a little later,NO
+Copy of 20210812_SharkOutsideLineUP.mp4,Good,None,Calm,1,10+,0,87.5,3840,Little,Drone moves to keep shark in frame,NO
+Copy of 20210909_SharkSUP.mp4,Good,Little,Calm,1,2,0,245.8,3840,Severe,Lots of movement and rotation,NO
+Copy of 20210910_SharkInsideLineUp_GreatInteraction.mp4,Good,None,Calm,1,10+,0,80.5,3840,Moderate,"Drone moves, rotates and zooms in to get better view of shark",NO
+Copy of 20210910_SharkSpeedingPastSurfers.mp4,Good,None,Calm,1,3,0,311.3,3840,Moderate,Drone rotates to keep shark in frame,NO
+Copy of 20210910_SharkSwimmerSurfer.mp4,Good,Moderate,Moderate,1,10+,0,115.4,3840,Severe,Camera swiftly pans up in the end,NO
+Copy of 20210910_SUPInteraction.mp4,Moderate,Little,Calm,1,5,0,115.2,3840,Moderate,Camera swiftly pans up in the end,NO
+Copy of 20210910_SurferTowardsShark.mp4,Moderate,Little,Moderate,1,8,1,126.2,3840,Moderate,Shark disappears under wave crest,NO
+Copy of 20210910_TwoSharksInsideLineUp.mp4,Moderate,Little,Moderate,2,10+,1,113,3840,Little,The first one slowly moved to murkier waters but a second one appared later on and we had a pretty clear view of it,NO
+example_vid_1_trimmed_tracking.mp4,,,,,,,60.5,1920,,,NO
+example_vid_2_tracking.mp4,,,,,,,206.9,3840,,,NO
+example_vid_3_tracking.mp4,,,,,,,157.3,1920,,,NO
+example_vid_5_tracking.mp4,,,,,,,122,3840,,,NO
+multi_shark.mp4,,,,,,,157,1920,,,NO
+single_shark.mp4,,,,,,,145.5,1920,,,NO
+test_new_1.mp4,,,,,,,106.8,3840,,,NO
+test_new_1_trimmed.mp4,,,,,,,57.9,1920,,,NO
+test_new_2.mp4,,,,,,,182.4,3840,,,NO
+test_new_3.mp4,,,,,,,153.5,1920,,,NO
+test_new_4.mp4,,,,,,,151.3,3840,,,NO
+test_new_6.mp4,,,,,,,78.4,3840,,,NO
+test_new_8.mp4,,,,,,,112.3,3840,,,NO
+test_new_8_trimmed.mp4,,,,,,,38.9,1280,,,NO
+Tracking_example_1.mp4,,,,,,,100.1,3840,,,NO
+Tracking_example_2_before_enhancement.mp4,,,,,,,204.7,3840,,,NO
+Tracking_example_2_enhanced.mp4,,,,,,,218,3840,,,NO
+Tracking_example_3.mp4,,,,,,,144.5,1920,,,NO

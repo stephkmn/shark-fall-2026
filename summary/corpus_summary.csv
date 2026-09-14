@@ -1,0 +1,10 @@
+video,class,track_id,n_observations,duty_cycle,len_ref_p95_px,flexion_median,sigma_px,sigma_reliable,speed_bl_s_median,divergence_abs_median_deg,turning_ratio_obs_over_floor,gap_count,gap_max_s,board_min_dist_bl,divergence_frac_reversed,divergence_verdict,divergence_mean_signed_forward_deg,divergence_resultant_R_forward,divergence_flips_per_s,divergence_flips_per_s_white_noise,divergence_disp_over_sigma,divergence_sign_conflict_clip
+Copy of 20210615_HayleeErinShark4,shark,0,76,1.000,155.3,0.197,4.49,True,0.329,45.3,1.41,0,,11.32,0.111,below-resolution,7.4,0.678,0.478,1.499,3.79,False
+Copy of 20210615_SharkBetweenSurferSUP2,shark,0,59,0.711,122.7,0.125,5.01,False,0.307,16.8,1.43,4,5.005,3.88,0.021,below-resolution,-5.0,0.801,0.999,1.499,2.51,False
+Copy of 20210615_SharkCloseToShoreSurfers3,shark,0,50,0.806,108.7,0.199,6.00,True,0.402,33.8,1.10,5,1.668,17.96,0.225,below-resolution,-20.4,0.868,0.937,1.499,2.43,False
+Copy of 20210615_SharkSUPClose (2),shark,0,123,0.961,137.9,0.128,4.85,True,0.331,45.2,1.61,1,2.002,1.24,0.142,below-resolution,-18.4,0.605,0.692,1.499,3.14,True
+Copy of 20210615_SharkSUPClose (2),shark,1,127,1.000,110.4,0.092,4.66,False,0.322,67.5,1.01,0,,12.65,0.096,below-resolution,40.3,0.503,0.735,1.499,2.54,True
+Copy of 20210615_SharkSUPClose (2),shark,2,81,0.633,117.1,0.157,4.17,True,0.406,75.6,1.16,1,16.016,13.17,0.093,below-resolution,60.2,0.578,0.214,1.499,3.81,True
+Copy of 20210728-shark-swimmer,shark,0,73,0.948,141.0,0.188,5.27,True,0.262,29.4,1.34,1,1.668,4.95,0.031,below-resolution,3.0,0.677,1.177,1.499,2.34,False
+Copy of 20210909_SharkSUP,shark,0,64,1.000,267.4,0.044,3.82,True,0.251,27.6,3.06,0,,7.05,0.000,below-resolution,-8.3,0.804,0.532,1.499,5.87,False
+Copy of 20210910_SharkSpeedingPastSurfers,shark,0,55,0.917,287.7,0.082,5.28,True,0.773,87.1,4.13,1,2.002,4.46,0.358,reversed,-15.1,0.714,1.293,1.499,14.04,False
