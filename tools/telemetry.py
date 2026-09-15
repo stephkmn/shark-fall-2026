@@ -686,12 +686,16 @@ def compute_scale(telem, args):
 class Ob:
     """One observation of one object on one frame, in original pixels."""
     __slots__ = ("frame", "ts", "cls", "tid", "estimated", "nose", "tail",
-                 "centroid", "rows")
+                 "centroid", "rows", "nose_s", "tail_s", "centroid_s",
+                 "reliable", "has_stab")
 
     def __init__(self, frame, ts, cls, tid, est):
         self.frame, self.ts, self.cls, self.tid = frame, ts, cls, tid
         self.estimated = est
         self.nose = self.tail = self.centroid = None
+        self.nose_s = self.tail_s = self.centroid_s = None
+        self.reliable = None          # None until a stabilized row is joined
+        self.has_stab = False
         self.rows = []
 
     def chord_px(self):
@@ -699,13 +703,19 @@ class Ob:
             return None
         return math.dist(self.nose, self.tail)
 
+    @staticmethod
+    def _mid(centroid, nose, tail):
+        if centroid is not None:
+            return centroid
+        if nose is not None and tail is not None:
+            return ((nose[0] + tail[0]) / 2.0, (nose[1] + tail[1]) / 2.0)
+        return nose
+
     def point(self):
-        if self.centroid is not None:
-            return self.centroid
-        if self.nose is not None and self.tail is not None:
-            return ((self.nose[0] + self.tail[0]) / 2.0,
-                    (self.nose[1] + self.tail[1]) / 2.0)
-        return self.nose
+        return self._mid(self.centroid, self.nose, self.tail)
+
+    def point_stab(self):
+        return self._mid(self.centroid_s, self.nose_s, self.tail_s)
 
 
 def load_points(path):
@@ -751,12 +761,58 @@ def infer_step(frames):
     return int(statistics.mode(d)) if len(d) > 1 else int(d[0])
 
 
+def join_stabilized(name, obs):
+    """Join annotations/<video>_stabilized.csv onto the observations.
+
+    Key is (frame_idx, class, track_id, point_type) exactly as specified. The
+    stabilized file is opened read-only and never written.
+
+    Returns (n_joined, n_unmatched, present). A row that fails to match is
+    counted and reported by clip, never dropped quietly -- an unmatched row
+    means the two files disagree about what was annotated, which is a much
+    bigger problem than a missing speed value.
+    """
+    path = os.path.join(ANNOT_DIR, f"{name}_stabilized.csv")
+    if not os.path.exists(path):
+        return 0, 0, False
+    n_joined = n_unmatched = 0
+    with open(path, newline="") as fh:
+        for r in csv.DictReader(fh):
+            pt = (r.get("point_type") or "").strip()
+            if pt not in ("nose", "tail", "centroid"):
+                continue
+            try:
+                key = (int(float(r["frame_idx"])), (r.get("class") or "").strip(),
+                       int(float(r["track_id"])), pt)
+            except (ValueError, TypeError, KeyError):
+                n_unmatched += 1
+                continue
+            o = obs.get((key[1], key[2], key[0]))
+            if o is None:
+                n_unmatched += 1
+                continue
+            xs, ys = (r.get("x_stab") or "").strip(), (r.get("y_stab") or "").strip()
+            if xs and ys:
+                try:
+                    setattr(o, pt + "_s", (float(xs), float(ys)))
+                    o.has_stab = True
+                except ValueError:
+                    pass
+            rel = str(r.get("stab_reliable", "")).strip().lower() in ("true", "1", "yes")
+            # One observation spans several rows (nose and tail). Reliability is
+            # a property of the frame, so require every row of it to agree.
+            o.reliable = rel if o.reliable is None else (o.reliable and rel)
+            n_joined += 1
+    return n_joined, n_unmatched, True
+
+
 def metric_for_clip(name, telem, args):
     """Join telemetry to the points CSV and convert to metres, per frame."""
     pts_path = os.path.join(ANNOT_DIR, f"{name}_points.csv")
     if not os.path.exists(pts_path):
         return None
     rows, fields, obs = load_points(pts_path)
+    n_join, n_unmatched, has_stab = join_stabilized(name, obs)
     t = telem[name]
     gsd, fps, last_f = t["gsd"], t["fps"], t["last_frame"]
 
@@ -766,8 +822,12 @@ def metric_for_clip(name, telem, args):
     for k in tracks:
         tracks[k].sort(key=lambda o: o.frame)
 
+    n_obs_rows = sum(len(o.rows) for o in obs.values())
     out = {"name": name, "tracks": {}, "n_no_telem": 0, "rows": rows,
-           "fields": fields, "obs": obs, "gsd": gsd, "last_frame": last_f}
+           "fields": fields, "obs": obs, "gsd": gsd, "last_frame": last_f,
+           "has_stab": has_stab, "n_join": n_join, "n_unmatched": n_unmatched,
+           "n_obs_rows": n_obs_rows,
+           "speed_source": "both" if has_stab else "raw_only"}
 
     for key, lst in sorted(tracks.items()):
         cls, tid = key
@@ -795,7 +855,12 @@ def metric_for_clip(name, telem, args):
 
         # --- speed: pixel displacement over the interval, scaled by the mean
         # gsd of its two endpoints (altitude can change between them).
+        # Both speeds use the SAME mean-of-endpoints gsd. That is deliberate:
+        # the point of the comparison is to isolate the camera-translation
+        # effect, so the scale factor must be identical on both sides or the
+        # ratio picks up a scale difference as well and stops being readable.
         sp_ms, sp_px_s, n_gap, n_nogsd = [], [], 0, 0
+        sp_ms_stab, n_nulled, n_nostab = [], 0, 0
         for a, b in zip(lst, lst[1:]):
             if b.frame - a.frame != step:
                 n_gap += 1
@@ -808,9 +873,24 @@ def metric_for_clip(name, telem, args):
                 n_nogsd += 1
                 continue
             dt = (b.frame - a.frame) / fps
+            g_mean = (ga + gb) / 2.0
             d_px = math.dist(pa, pb)
             sp_px_s.append(d_px / dt)
-            sp_ms.append(d_px * ((ga + gb) / 2.0) / dt)
+            sp_ms.append(d_px * g_mean / dt)
+
+            if not has_stab:
+                continue
+            qa, qb = a.point_stab(), b.point_stab()
+            if qa is None or qb is None:
+                n_nostab += 1
+                continue
+            # Where stabilization is not reliable the stabilized speed is null,
+            # never the raw value. Substituting raw would turn this column into
+            # a silent mixture of two different measurements.
+            if not (a.reliable and b.reliable):
+                n_nulled += 1
+                continue
+            sp_ms_stab.append(math.dist(qa, qb) * g_mean / dt)
 
         out["tracks"][key] = {
             "n": len(lst), "step": step,
@@ -823,6 +903,12 @@ def metric_for_clip(name, telem, args):
             "speed_bl_med": ((statistics.median(sp_ms) / L_ref_m)
                              if sp_ms and L_ref_m else None),
             "n_speed": len(sp_ms), "n_gap": n_gap, "n_nogsd": n_nogsd,
+            "speed_ms_stab_med": (statistics.median(sp_ms_stab)
+                                  if sp_ms_stab else None),
+            "n_speed_stab": len(sp_ms_stab), "n_nulled": n_nulled,
+            "n_nostab": n_nostab,
+            "ratio": ((statistics.median(sp_ms_stab) / statistics.median(sp_ms))
+                      if sp_ms_stab and sp_ms else None),
         }
 
     # --- closest shark-to-board approach, in metres --------------------------
@@ -852,12 +938,13 @@ def write_metric_csv(m, telem):
     """annotations/<video>_metric.csv -- originals plus the metric columns."""
     name = m["name"]
     gsd, rows, fields = m["gsd"], m["rows"], m["fields"]
-    extra = ["x_m", "y_m", "length_m", "speed_m_s", "gsd_m_per_px",
-             "nadir_verified"]
+    extra = ["x_m", "y_m", "length_m", "speed_m_s_raw", "speed_m_s_stab",
+             "speed_source", "gsd_m_per_px", "nadir_verified"]
     out_fields = list(fields) + [c for c in extra if c not in fields]
 
     # length and speed live on the observation, so index them by row
-    length_by_row, speed_by_row = {}, {}
+    length_by_row, speed_by_row, speed_stab_by_row = {}, {}, {}
+    has_stab = m.get("has_stab", False)
     tracks = defaultdict(list)
     for (cls, tid, _f), o in m["obs"].items():
         tracks[(cls, tid)].append(o)
@@ -879,9 +966,16 @@ def write_metric_csv(m, telem):
             if pa is None or pb is None or ga is None or gb is None:
                 continue
             dt = (b.frame - a.frame) / fps
-            v = math.dist(pa, pb) * ((ga + gb) / 2.0) / dt
+            g_mean = (ga + gb) / 2.0
             for ri in b.rows:
-                speed_by_row[ri] = v
+                speed_by_row[ri] = math.dist(pa, pb) * g_mean / dt
+            if not has_stab:
+                continue
+            qa, qb = a.point_stab(), b.point_stab()
+            if qa is None or qb is None or not (a.reliable and b.reliable):
+                continue            # stays null; never falls back to raw
+            for ri in b.rows:
+                speed_stab_by_row[ri] = math.dist(qa, qb) * g_mean / dt
 
     path = os.path.join(ANNOT_DIR, f"{name}_metric.csv")
     n_null = 0
@@ -903,7 +997,9 @@ def write_metric_csv(m, telem):
             o["x_m"] = f"{x * g:.4f}" if (g is not None and x is not None) else ""
             o["y_m"] = f"{y * g:.4f}" if (g is not None and y is not None) else ""
             o["length_m"] = fnum_(length_by_row.get(i), 4)
-            o["speed_m_s"] = fnum_(speed_by_row.get(i), 4)
+            o["speed_m_s_raw"] = fnum_(speed_by_row.get(i), 4)
+            o["speed_m_s_stab"] = fnum_(speed_stab_by_row.get(i), 4)
+            o["speed_source"] = m.get("speed_source", "raw_only")
             o["nadir_verified"] = "False"
             w.writerow(o)
     return path, n_null
@@ -950,6 +1046,50 @@ def step4(telem, args):
                   f"{fnum_(t['L_ref_px'], 1):>9}{fnum_(L, 2):>9}"
                   f"{fnum_(v, 3):>11}{fnum_(t['speed_ms_p90'], 3):>7}"
                   f"{fnum_(t['speed_bl_med'], 3):>7}{t['n_speed']:>5}  {verdict}")
+
+    # --- raw vs stabilized speed -------------------------------------------
+    banner("SPEED: RAW vs STABILIZED  (m/s)")
+    print("  speed_m_s_raw  uses (x, y)           -- still contains drone motion")
+    print("  speed_m_s_stab uses (x_stab, y_stab) -- camera motion removed")
+    print("  Both use the same mean-of-endpoints gsd, so the ratio isolates the")
+    print("  camera effect. Intervals where stab_reliable is False are NULL in")
+    print("  the stabilized column, never backfilled from the raw one.\n")
+    for m in results:
+        if m.get("n_unmatched"):
+            print(f"  ! JOIN WARNING  {m['name']}: {m['n_unmatched']} stabilized "
+                  f"row(s) did not match a points row")
+        if m.get("has_stab") and m.get("n_join") != m.get("n_obs_rows"):
+            print(f"  ! JOIN WARNING  {m['name']}: joined {m['n_join']} rows "
+                  f"against {m['n_obs_rows']} observation rows in the points CSV")
+    print(f"{'clip / track':<42}{'raw':>8}{'stab':>8}{'ratio':>8}{'n raw':>7}"
+          f"{'n stab':>7}{'nulled':>8}  flag")
+    print("-" * 96)
+    n_susp = 0
+    for m in results:
+        for key, t in sorted(m["tracks"].items()):
+            if not m.get("has_stab"):
+                print(f"{(m['name'][:32] + ' ' + key[0] + str(key[1]))[:41]:<42}"
+                      f"{fnum_(t['speed_ms_med'], 3):>8}{'-':>8}{'-':>8}"
+                      f"{t['n_speed']:>7}{'-':>7}{'-':>8}  raw_only")
+                continue
+            r = t["ratio"]
+            susp = r is not None and not (0.7 <= r <= 1.4)
+            if susp:
+                n_susp += 1
+            flag = "SUSPICIOUS - check the join" if susp else ""
+            print(f"{(m['name'][:32] + ' ' + key[0] + str(key[1]))[:41]:<42}"
+                  f"{fnum_(t['speed_ms_med'], 3):>8}"
+                  f"{fnum_(t['speed_ms_stab_med'], 3):>8}"
+                  f"{(f'{r:.3f}x' if r else '-'):>8}{t['n_speed']:>7}"
+                  f"{t['n_speed_stab']:>7}{t['n_nulled']:>8}  {flag}")
+    print()
+    if n_susp:
+        print(f"  {n_susp} track(s) fall outside the expected 0.7-1.4x band. Day-3")
+        print(f"  stabilization ratios ran 0.811x to 1.141x, so a large divergence")
+        print(f"  points at the join rather than at the animals. NOT reported as fact.")
+    else:
+        print(f"  All ratios inside 0.7-1.4x, consistent with the day-3 range "
+              f"(0.811x-1.141x).")
 
     # --- closest approach ---------------------------------------------------
     print()
