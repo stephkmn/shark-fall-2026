@@ -53,6 +53,7 @@ Thumbs.db
 *~
 .vscode/
 .idea/
+*.key
 
 # ---------------------------------------------------------------------------
 # Deliberately NOT ignored, listed here so the intent survives:
