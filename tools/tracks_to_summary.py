@@ -179,6 +179,16 @@ def die(msg, code=1):
     print(f"error: {msg}", file=sys.stderr)
     sys.exit(code)
 
+def _stem_from_input(path, video):
+    """Output stem from the INPUT filename, so a dense pass never overwrites
+    the sparse summary for the same video."""
+    base = os.path.splitext(os.path.basename(path))[0]
+    vstem = os.path.splitext(os.path.basename(video))[0]
+    if base.endswith("_points"):
+        return vstem
+    if base.endswith("_points_dense"):
+        return f"{vstem}_dense"
+    return base
 
 def fnum(x, nd=2):
     return "" if x is None else f"{x:.{nd}f}"
@@ -961,7 +971,7 @@ def analyze(path, args):
 
     return {
         "path": path, "data": data, "video": video,
-        "stem": os.path.splitext(os.path.basename(video))[0],
+        "stem": _stem_from_input(path, video),
         "fps": fps, "fps_src": fps_src, "step": step,
         "board_step": board_step, "bs_src": bs_src,
         "stats": stats, "sharks": sharks,
