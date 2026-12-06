@@ -1,4 +1,4 @@
-# shrak — drone footage of white sharks near surfers
+# shark — drone footage of white sharks near surfers
 
 Measuring how sharks move around people in overhead drone video, from
 hand-clicked positions rather than an automatic detector.
