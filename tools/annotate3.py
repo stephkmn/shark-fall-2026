@@ -56,15 +56,28 @@ Preloaded "not_visible" / "none_visible" / "track_end" statements are DISPLAYED
 but never auto-written: a claim that nothing is there is yours to make, with m,
 x or e.
 
-Two independent flags
----------------------
-  estimated         the existing per-observation flag: nose or tail partly
-                    obscured, the position is a best guess. Armed with ?
-  estimated_dorsal  the dorsal fin specifically was not visible (shark deeper,
-                    glare, wave) and its point is a guess. Armed with d
-They are separate columns and are never conflated. Both are recorded on every
-row of the observation they belong to, so a filter on either drops the whole
-observation rather than leaving a headless remnant.
+Two independent PER-POINT flags
+-------------------------------
+  estimated         this point was partly obscured and its position is a best
+                    guess. Armed with ?, and it applies to the NEXT POINT
+                    CLICKED and to no other. A guessed nose flags the nose row;
+                    the dorsal and tail rows are untouched.
+  estimated_dorsal  the dorsal fin was not visible (shark deeper, glare, wave)
+                    and its point is a guess. Armed with d; it waits for the
+                    dorsal to be placed and then flags the dorsal row alone.
+They are separate columns and are never conflated, and neither is ever stamped
+across the other rows of the observation. A consumer that wants the older
+whole-observation behaviour can still get it by OR-ing the flag over an
+observation's rows; a consumer that wants the nose-tail chord can now keep an
+observation whose dorsal alone was guessed.
+
+  flags_armed       the audit trail, written identically on every row of one
+                    observation: which flags fired while it was built, e.g.
+                    "estimated:tail|estimated_dorsal". It records the
+                    annotator's intent independently of the per-point columns,
+                    so this distinction stays recoverable from the file alone.
+                    An empty value on a row that has estimated=True marks a row
+                    written before this column existed.
 
 Three states that stay distinct
 -------------------------------
@@ -122,7 +135,7 @@ ANNOTATIONS = os.path.join(ROOT, "annotations")
 
 CSV_COLUMNS = ["video", "frame_idx", "timestamp_s", "class", "track_id",
                "point_type", "x", "y", "estimated", "estimated_dorsal",
-               "source", "frame_width", "frame_height"]
+               "flags_armed", "source", "frame_width", "frame_height"]
 
 # The sparse first pass, read-only.
 SPARSE_COLUMNS = ["video", "frame_idx", "timestamp_s", "class", "track_id",
@@ -391,19 +404,27 @@ class Obj:
     pass. Sharks have nose/dorsal/tail; boards have a single centroid. Points
     are ORIGINAL-pixel coordinates.
 
-    estimated and estimated_dorsal are object-level and independent: the first
-    says a nose or tail was partly obscured, the second says the dorsal fin was
-    not actually visible and its point is a guess.
+    Both flags are PER-POINT and independent. `est` marks the individual
+    points that were guessed because they were obscured: a guessed nose flags
+    the nose and says nothing about the tail. `est_dorsal` says the dorsal fin
+    was not actually visible and its point is a guess; it belongs to the dorsal
+    point alone. Neither ever spreads to a point the annotator did not flag.
+
+    `flags_armed` is the audit trail: which flags were armed while this object
+    was being built, in the order they fired. It is written to every row of the
+    object so that a later reader can always reconstruct the annotator's intent
+    even if the per-point columns are ever mis-read again.
     """
 
-    def __init__(self, cls, track_id, kind, estimated=False, estimated_dorsal=False):
+    def __init__(self, cls, track_id, kind):
         self.cls = cls
         self.track_id = int(track_id)
         self.kind = kind
         self.pt = {}            # slot -> (x, y) in original pixels
         self.src = {}           # slot -> "clicked" | "preloaded"
-        self.estimated = bool(estimated)
-        self.estimated_dorsal = bool(estimated_dorsal)
+        self.est = {}           # slot -> True when THAT point is a guess
+        self.est_dorsal = False # the dorsal point specifically is a guess
+        self.flags_armed = []   # audit: flags armed while this object was built
 
     # ---- slots ----
     def slots(self):
@@ -419,6 +440,28 @@ class Obj:
     def clear(self, slot):
         self.pt.pop(slot, None)
         self.src.pop(slot, None)
+        self.est.pop(slot, None)
+
+    # ---- flags (per-point, never object-wide) ----
+    def _armed(self, tag):
+        if tag not in self.flags_armed:
+            self.flags_armed.append(tag)
+
+    def flag(self, slot):
+        """The point in `slot` was guessed. Flags that point and nothing else."""
+        self.est[slot] = True
+        self._armed(f"estimated:{slot}")
+
+    def flag_dorsal(self):
+        """The dorsal fin was not visible. Flags the dorsal point only."""
+        self.est_dorsal = True
+        self._armed("estimated_dorsal")
+
+    def any_estimated(self):
+        return any(self.est.values())
+
+    def est_slots(self):
+        return [s for s in self.slots() if self.est.get(s)]
 
     def filled(self):
         return [s for s in self.slots() if self.pt.get(s) is not None]
@@ -473,9 +516,9 @@ class Obj:
             tag += f" [{got or '-'}]" if not self.complete() else ""
         if self.all_preloaded():
             tag += " pre"
-        if self.estimated:
-            tag += " ~est"
-        if self.estimated_dorsal:
+        if self.est:
+            tag += " ~est[" + "".join(s[0] for s in self.est_slots()) + "]"
+        if self.est_dorsal:
             tag += " ~dors"
         return tag
 
@@ -540,17 +583,20 @@ class Preload:
                 key = (fi, cls, tid)
                 o = pend.get(key)
                 if o is None or o.pt.get(pt) is not None:
-                    o = Obj(cls, tid, "obs", est)
+                    o = Obj(cls, tid, "obs")
                     pend[key] = o
                     objs.append(o)
                 o.set(pt, xy, "preloaded")
-                o.estimated = o.estimated or est
+                if est:
+                    o.flag(pt)          # the sparse flag belongs to THIS point
             elif pt == "centroid" and xy is not None:
-                o = Obj(cls, tid, "obs", est)
+                o = Obj(cls, tid, "obs")
                 o.set("centroid", xy, "preloaded")
+                if est:
+                    o.flag("centroid")
                 objs.append(o)
             elif pt in ("not_visible", "none_visible", "track_end"):
-                objs.append(Obj(cls or "all", tid, pt, est))
+                objs.append(Obj(cls or "all", tid, pt))
 
     def on(self, fi):
         return self.frames.get(fi, [])
@@ -596,6 +642,7 @@ class Store:
             pt = (r.get("point_type") or "").strip()
             est = str(r.get("estimated", "")).strip().lower() in ("true", "1", "yes")
             estd = str(r.get("estimated_dorsal", "")).strip().lower() in ("true", "1", "yes")
+            armed = [t for t in (r.get("flags_armed") or "").split("|") if t]
             src = (r.get("source") or "clicked").strip() or "clicked"
             xy = None
             if r.get("x") not in (None, "") and r.get("y") not in (None, ""):
@@ -605,23 +652,35 @@ class Store:
                     xy = None
             objs = self.frames.setdefault(fi, [])
             self.persisted.add(fi)
+            # Flags are read back exactly as written, per point. Rows from
+            # before flags_armed existed carried an object-wide stamp; they are
+            # left as they are rather than second-guessed, and flags_armed is
+            # empty for them, which is itself the signal that they predate it.
             if pt in SLOTS and xy is not None:
                 key = (fi, cls, tid)
                 o = shark.get(key)
                 if o is None:
-                    o = Obj(cls, tid, "obs", est, estd)
+                    o = Obj(cls, tid, "obs")
                     shark[key] = o
                     objs.append(o)
                 o.set(pt, xy, src)
-                o.estimated = o.estimated or est
-                o.estimated_dorsal = o.estimated_dorsal or estd
+                if est:
+                    o.est[pt] = True
+                if estd and pt == "dorsal":
+                    o.est_dorsal = True
+                for t in armed:
+                    o._armed(t)
             elif pt == "centroid" and xy is not None:
                 # boards are one point each; anonymous ones must not collapse
-                o = Obj(cls, tid, "obs", est, estd)
+                o = Obj(cls, tid, "obs")
                 o.set("centroid", xy, src)
+                if est:
+                    o.est["centroid"] = True
+                for t in armed:
+                    o._armed(t)
                 objs.append(o)
             elif pt in ("not_visible", "none_visible", "track_end"):
-                objs.append(Obj(cls or "all", tid, pt, est, estd))
+                objs.append(Obj(cls or "all", tid, pt))
         # Unlike the sparse pass, a partial shark is kept: nose+tail carried
         # from the preload with the dorsal still to come is a real, meaningful
         # intermediate state, and `source` says exactly where each point is from.
@@ -640,8 +699,13 @@ class Store:
                     "point_type": pt,
                     "x": "" if xy is None else f"{xy[0]:.2f}",
                     "y": "" if xy is None else f"{xy[1]:.2f}",
-                    "estimated": "True" if o.estimated else "False",
-                    "estimated_dorsal": "True" if o.estimated_dorsal else "False",
+                    # PER-POINT. `estimated` is true only on the row whose own
+                    # point was guessed; `estimated_dorsal` only on the dorsal
+                    # row. Neither is ever stamped across the other two rows.
+                    "estimated": "True" if o.est.get(pt) else "False",
+                    "estimated_dorsal": ("True" if (pt == "dorsal" and o.est_dorsal)
+                                         else "False"),
+                    "flags_armed": "|".join(o.flags_armed),
                     "source": src,
                     "frame_width": self.w,
                     "frame_height": self.h,
@@ -1052,17 +1116,21 @@ class Annotator:
                 if any(o.cls == "board" and o.kind == "obs"
                        and _same_pt(o.pt.get("centroid"), c) for o in objs):
                     continue
-                o = Obj("board", p.track_id, "obs", p.estimated)
+                o = Obj("board", p.track_id, "obs")
                 o.set("centroid", c, "preloaded")
+                if p.est.get("centroid"):
+                    o.flag("centroid")
                 objs.append(o)
                 added += 1
             else:
                 if any(o.cls == "shark" and o.track_id == p.track_id for o in objs):
                     continue
-                o = Obj("shark", p.track_id, "obs", p.estimated)
+                o = Obj("shark", p.track_id, "obs")
                 for s in ("nose", "tail"):
                     if p.pt.get(s) is not None:
                         o.set(s, p.pt[s], "preloaded")
+                        if p.est.get(s):
+                            o.flag(s)   # carry the sparse flag point-for-point
                 if not o.filled():
                     continue
                 objs.append(o)
@@ -1100,7 +1168,7 @@ class Annotator:
         o.set("centroid", pt, "clicked")
         self.objs.append(o)
         if self.estimated_armed:
-            o.estimated = True
+            o.flag("centroid")
             self.estimated_armed = False
         self.hist.append({"obj": o, "slot": "centroid", "old": None,
                           "old_src": None, "created": True})
@@ -1128,12 +1196,16 @@ class Annotator:
         old, old_src = o.set(slot, pt, "clicked")
         self.hist.append({"obj": o, "slot": slot, "old": old,
                           "old_src": old_src, "created": created})
-        # flags attach to the observation, not to the individual point
+        # Flags attach to the POINT just clicked, never to the observation.
+        # `estimated` lands on this slot alone. `estimated_dorsal` is about the
+        # dorsal fin by definition, so it waits for the dorsal to exist rather
+        # than being consumed by whichever click happens to come next.
         if self.estimated_armed:
-            o.estimated = True
+            o.flag(slot)
             self.estimated_armed = False
-        if self.est_dorsal_armed:
-            o.estimated_dorsal = True
+        if self.est_dorsal_armed and (slot == "dorsal"
+                                      or o.pt.get("dorsal") is not None):
+            o.flag_dorsal()
             self.est_dorsal_armed = False
         if old is not None and old_src == "preloaded":
             log_override(self.name, self.frame_idx, self.timestamp(),
@@ -1161,9 +1233,9 @@ class Annotator:
         if fr is not None:
             bits.append(f"dorsal at {fr * 100:.0f}% of body")
         tags = []
-        if o.estimated:
-            tags.append("estimated")
-        if o.estimated_dorsal:
+        if o.est:
+            tags.append("estimated: " + ", ".join(o.est_slots()))
+        if o.est_dorsal:
             tags.append("estimated dorsal")
         self.say(f"shark {o.track_id} complete: " + ", ".join(bits)
                  + (("  (" + "; ".join(tags) + ")") if tags else ""), COL_OK)
@@ -1458,7 +1530,7 @@ class Annotator:
                 if not pre:
                     cv2.circle(view, p, 2, col, -1, cv2.LINE_AA)
                 self.label(view, o.label(), (p[0] + 10, p[1] - 10),
-                           COL_EST if o.estimated else col, 0.46)
+                           COL_EST if o.any_estimated() else col, 0.46)
 
     def draw_shark(self, view, o):
         scr = {s: self._ip(self.v.to_screen(*o.pt[s]))
@@ -1466,7 +1538,7 @@ class Annotator:
         if not any(self._onscreen(p) for p in scr.values()):
             return
         chain = [scr[s] for s in SLOTS if s in scr]
-        line_col = COL_EST if o.estimated else COL_SHARK_LINE
+        line_col = COL_EST if o.any_estimated() else COL_SHARK_LINE
         for a, b in zip(chain, chain[1:]):
             cv2.line(view, a, b, COL_HALO, 3, cv2.LINE_AA)
             cv2.line(view, a, b, line_col, 1, cv2.LINE_AA)
@@ -1478,11 +1550,15 @@ class Annotator:
                 self.marker(view, p, col, style, size)
                 if s == "nose":
                     cv2.circle(view, p, 3, col, 1, cv2.LINE_AA)
-                if s == "dorsal" and o.estimated_dorsal:
+                if s == "dorsal" and o.est_dorsal:
                     cv2.circle(view, p, 9, COL_ESTD, 1, cv2.LINE_AA)
+            if o.est.get(s):
+                # ring the guessed point itself, so which one is flagged is
+                # visible on the frame and not just in the label
+                cv2.circle(view, p, 11, COL_EST, 1, cv2.LINE_AA)
         anchor = scr.get("nose") or next(iter(scr.values()))
         self.label(view, o.label(), (anchor[0] + 10, anchor[1] - 10),
-                   COL_EST if o.estimated else COL_NOSE)
+                   COL_EST if o.any_estimated() else COL_NOSE)
         if o.track_id == self.cur_id["shark"] and o.missing():
             nxt = self.target_slot or o.next_slot()
             self.label(view, f"click {SLOT_NEXT_HINT[nxt]}",
@@ -1571,7 +1647,7 @@ class Annotator:
             put(self.flash, 12, y, self.flash_col, 0.45)
         else:
             put("h help | s shark  b/B board  i id  a auto-id | d est-dorsal  "
-                "? estimated | m not-visible  x nothing  e end | t preload  "
+                "? est(point) | m not-visible  x nothing  e end | t preload  "
                 "r retarget  u undo | n next  p prev  q quit",
                 12, y, (118, 124, 136), 0.41)
 
@@ -1687,12 +1763,13 @@ class Annotator:
             self.say(f"{self.cls} id -> {self.cur_id[self.cls]}")
         elif kk == ord('d'):
             self.est_dorsal_armed = not self.est_dorsal_armed
-            self.say("ESTIMATED-DORSAL armed: the next shark's dorsal is a guess "
-                     "(fin not visible)" if self.est_dorsal_armed
+            self.say("ESTIMATED-DORSAL armed: this shark's DORSAL POINT ONLY is "
+                     "a guess (fin not visible)" if self.est_dorsal_armed
                      else "estimated_dorsal cleared", COL_ESTD)
         elif kk in (ord('?'), ord('/')):
             self.estimated_armed = not self.estimated_armed
-            self.say("ESTIMATED armed for the next object (nose or tail obscured)"
+            self.say("ESTIMATED armed for the NEXT POINT ONLY (that point is "
+                     "obscured; the others are unaffected)"
                      if self.estimated_armed else "estimated flag cleared", COL_EST)
         elif kk == ord('m'):
             self.mark_not_visible()
